@@ -1,5 +1,102 @@
 [
   {
+    "id": "fabric-sky-rehearsal",
+    "interests": [
+      "real-world",
+      "behind-scenes"
+    ],
+    "resources": [],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@claudeai",
+    "source_language": "en",
+    "source_date": "2026-12-18",
+    "added_on": "2026-12-21",
+    "url": "https://x.com/claudeai/status/2133949120301912506",
+    "title": "Rehearse a sky made of fabric",
+    "preview": "Boris Acket fed his stage control signals into a 3D preview and tuned how two sheets of fabric would move before hanging them.",
+    "summary": "Acket used Claude Code to build a 3D sketch that accepted his usual OSC signals. The film shows the tuning interface and the finished installation. The crew still iterated with real air and fabric in the hall.",
+    "result": {
+      "url": "https://www.youtube.com/watch?v=Aq1eIkQQNfk&t=151s",
+      "label": "Watch the simulation and the installation",
+      "image": "https://pbs.twimg.com/media/HZ1PfZSWQAA1jwk.jpg",
+      "alt": "A person stands beneath the two suspended fabric sheets in EINDER",
+      "image_size": [
+        1200,
+        824
+      ]
+    },
+    "followup": {
+      "url": "https://x.com/seanxthielen/status/2133974107972575362",
+      "label": "Read how the team rehearsed in the hall"
+    }
+  },
+  {
+    "id": "video-to-illustrated-transcript",
+    "interests": [
+      "transformations",
+      "behind-scenes"
+    ],
+    "resources": [
+      "prompt",
+      "source"
+    ],
+    "group": "make",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@simonw",
+    "source_language": "en",
+    "source_date": "2026-12-14",
+    "added_on": "2026-12-21",
+    "url": "https://x.com/simonw/status/2132181246231060504",
+    "title": "Make video demos skimmable",
+    "preview": "An AI picked frames to sit beside a demo’s reviewed transcript and linked each still to its timestamp. Readers could skim the whole demo.",
+    "summary": "Simon Willison used Claude Code to find each new video in his Atom feed, align frames with his reviewed subtitles, and show a local preview for approval before publishing. Asked who picked the frames, he said the model did.",
+    "excerpt": "New video check my blog's atom feed and do your thing",
+    "result": {
+      "url": "https://datasette.io/videos/day-19-how-datasette-io-works",
+      "label": "Read a finished transcript",
+      "image": "https://datasette.io/static/videos/day-19-how-datasette-io-works/frame-305.jpg",
+      "alt": "A published Datasette transcript with screenshots alongside the narration",
+      "image_size": [
+        1600,
+        900
+      ]
+    },
+    "followup": {
+      "url": "https://github.com/simonw/datasette.io/tree/main/videos",
+      "label": "Browse the transcript source"
+    }
+  },
+  {
+    "id": "live-camera-catches-a-lunge",
+    "interests": [
+      "critic",
+      "real-world"
+    ],
+    "resources": [],
+    "group": "challenge",
+    "task": "life",
+    "evidence": "artifact",
+    "author": "@nateherk",
+    "source_language": "en",
+    "source_date": "2026-12-19",
+    "added_on": "2026-12-21",
+    "url": "https://x.com/nateherk/status/2134016640677274017",
+    "title": "Catch a lunge mid-squat set",
+    "preview": "Nate Herk asked AI to count full squats. It called out a shallow rep, then interrupted when he switched to a lunge without speaking.",
+    "summary": "Herk used GPT-Live 1.2 in a custom live camera page and asked it to count complete reps and speak up when he broke the rule. In another test in the same video, it stalled when the guitar neck went out of view.",
+    "result": {
+      "url": "https://www.youtube.com/watch?v=cBf_vImVP10&t=57s",
+      "label": "Watch the unannounced switch"
+    },
+    "followup": {
+      "url": "https://www.youtube.com/watch?v=cBf_vImVP10&t=411s",
+      "label": "Watch the guitar test"
+    }
+  },
+  {
     "id": "pelican-playtest",
     "interests": [
       "critic"
