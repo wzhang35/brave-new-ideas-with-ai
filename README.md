@@ -12,8 +12,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
-<li><a href="#case-fabric-sky-rehearsal">Preview a fabric installation</a></li>
-<li><a href="#case-video-to-illustrated-transcript">Make video demos skimmable</a></li>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
@@ -32,6 +30,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-watercolor-tree">Claude paints with a robot</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
+<li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
+<li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
 
 <table>
@@ -47,9 +47,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (7)</summary>
+<details><summary>Creative transformations (6)</summary>
 <ul>
-<li><a href="#case-video-to-illustrated-transcript">Make video demos skimmable</a></li>
 <li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
@@ -62,9 +61,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (4)</summary>
+<details><summary>AI in the real world (3)</summary>
 <ul>
-<li><a href="#case-fabric-sky-rehearsal">Preview a fabric installation</a></li>
 <li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-watercolor-tree">Claude paints with a robot</a></li>
@@ -75,10 +73,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (6)</summary>
+<details><summary>Behind the scenes (4)</summary>
 <ul>
-<li><a href="#case-fabric-sky-rehearsal">Preview a fabric installation</a></li>
-<li><a href="#case-video-to-illustrated-transcript">Make video demos skimmable</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
@@ -105,18 +101,16 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Prompts &amp; excerpts (6)</summary>
+<details><summary>Prompts &amp; excerpts (5)</summary>
 <ul>
-<li><a href="#case-video-to-illustrated-transcript">Make video demos skimmable</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (5)</summary>
+<details><summary>Open source (4)</summary>
 <ul>
-<li><a href="#case-video-to-illustrated-transcript">Make video demos skimmable</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
@@ -152,44 +146,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
-
-- <a id="case-fabric-sky-rehearsal"></a><strong>Preview a fabric installation</strong> ·&nbsp;<a href="https://x.com/claudeai/status/2133949120301912506">@claudeai</a><br>Before hanging two giant fabric sheets, Boris Acket used AI to build a 3D preview driven by his existing stage control signals.
-
-  <img src="https://pbs.twimg.com/media/HZ1PfZSWQAA1jwk.jpg" alt="A person stands beneath the two suspended fabric sheets in EINDER" width="524" height="360">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://www.youtube.com/watch?v=Aq1eIkQQNfk&amp;t=151s">Watch the 3D preview at 2:31</a></p>
-
-  <p>The preview accepted Acket’s usual OSC control signals and let him adjust how the virtual cloth responded. The film shows the interface and the installed fabric moving overhead. His team also rehearsed with real wind and fabric in the hall.</p>
-
-  <p><a href="https://x.com/seanxthielen/status/2133974107972575362">Read how the team rehearsed in the hall</a></p>
-
-  <p>2026-12-18</p>
-
-  </details>
-
-- <a id="case-video-to-illustrated-transcript"></a><strong>Make video demos skimmable</strong> ·&nbsp;<a href="https://x.com/simonw/status/2132181246231060504">@simonw</a><br>An AI picked frames to sit beside a demo’s reviewed transcript and linked each still to its timestamp. Readers could skim the whole demo.
-
-  <img src="https://datasette.io/static/videos/day-19-how-datasette-io-works/frame-305.jpg" alt="A published Datasette transcript with screenshots alongside the narration" width="608" height="342">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://datasette.io/videos/day-19-how-datasette-io-works">Read a finished transcript</a></p>
-
-  <p><strong>Prompt excerpt</strong></p>
-
-  <blockquote>New video check my blog&#x27;s atom feed and do your thing</blockquote>
-
-  <p>Simon Willison used Claude Code to find each new video in his Atom feed, align frames with his reviewed subtitles, and show a local preview for approval before publishing. Asked who picked the frames, he said the model did.</p>
-
-  <p><a href="https://github.com/simonw/datasette.io/tree/main/videos">Browse the transcript source</a></p>
-
-  <p>2026-12-14</p>
-
-  </details>
 
 - <a id="case-pelican-playtest"></a><strong>25 AI playtesters in one game</strong> ·&nbsp;<a href="https://x.com/GoogleDeepMind/status/2134045838598893973">@GoogleDeepMind</a><br>Google gave 25 AI playtesters different jobs in a cycling game. One fix stopped X-Ray mode from blurring the bike.
 
