@@ -10,8 +10,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 - <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
 - <a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a>
 
-<details><summary>Quick scan · Latest cases (17)</summary>
+<details><summary>Quick scan · Latest cases (19)</summary>
 <ul>
+<li><a href="#case-rally-video-to-browser-racer">Turn a rally clip into a racer</a></li>
+<li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
@@ -35,28 +37,32 @@ Explore real projects, interactive demos and ideas worth stealing.
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (5)</summary>
+<details><summary>Mind-bending experiments (6)</summary>
 <ul>
+<li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-hidden-pen-motion">Can AI read hidden handwriting?</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (4)</summary>
+<details><summary>Creative transformations (5)</summary>
 <ul>
+<li><a href="#case-rally-video-to-browser-racer">Turn a rally clip into a racer</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (2)</summary>
+<details><summary>Unexpected mashups (3)</summary>
 <ul>
+<li><a href="#case-rally-video-to-browser-racer">Turn a rally clip into a racer</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (2)</summary>
+<details><summary>AI in the real world (3)</summary>
 <ul>
+<li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 </ul></details>
@@ -84,8 +90,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (4)</summary>
+<details><summary>Live demos (5)</summary>
 <ul>
+<li><a href="#case-rally-video-to-browser-racer">Turn a rally clip into a racer</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
@@ -111,8 +118,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (11)</summary>
+<details><summary>Inline videos (12)</summary>
 <ul>
+<li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
@@ -131,6 +139,42 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
+
+- <a id="case-rally-video-to-browser-racer"></a><strong>Turn a rally clip into a racer</strong> ·&nbsp;<a href="https://x.com/Ainthropos/status/2135132454776090973">@Ainthropos</a><br>An AI-made rally clip became a browser game with keyboard steering, a handbrake, and rain on the windshield.
+
+  <img src="https://pbs.twimg.com/amplify_video_thumb/2135127257949552640/img/A2iOVijxIy5nzW9Y.jpg" alt="AGI Racer’s cockpit view on a wet forest road" width="608" height="342">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://ainthropos.itch.io/agi-racer">Drive the browser build</a></p>
+
+  <p>Ainthropos used OpenAI’s rally animation as a reference and asked GPT-6.3 Astra to turn it into a playable game. The author reports a three-hour build with custom WebGL2 code, six generated textures, and 15 generated sounds.</p>
+
+  <p>Run the browser build and use WASD or the arrow keys to drive. Use Space for the handbrake.</p>
+
+  <p><a href="https://x.com/OpenAI/status/2135014455620846027">See the reference animation</a></p>
+
+  <p>2026-12-22</p>
+
+  </details>
+
+- <a id="case-robot-wrist-camera-vase"></a><strong>A robot rights a tilting vase</strong> ·&nbsp;<a href="https://x.com/OpenAI/status/2135014457265009092">@OpenAI</a><br>A vase tilted as the robot lifted it from a 3D printer. The robot aimed its other wrist camera at the vase, then straightened it.
+
+  <div><a id="media-robot-wrist-camera-vase"><div><video src="https://github.com/user-attachments/assets/34135a33-ca1c-4645-bab5-f4e3cd80a9e9" controls></video></div></a></div>
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://openai.com/index/voyager/#robotics">Read the lab notes</a></p>
+
+  <p>OpenAI gave GPT-Ada control of a two-armed robot to remove a vase from a 3D printer. The model used its free wrist camera for another angle when the vase tilted.</p>
+
+  <p>The 58-second video condenses approximately 73 minutes across four sessions, including connectivity interruptions. It shows one recovery in a lab setup.</p>
+
+  <p>2026-12-21 · <a href="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/3014934c-cb06-4faf-aeec-eea423690de4.f24258a2.mp4">Original video</a></p>
+
+  </details>
 
 - <a id="case-pelican-playtest"></a><strong>25 AI playtesters in one game</strong> ·&nbsp;<a href="https://x.com/GoogleDeepMind/status/2134045838598893973">@GoogleDeepMind</a><br>Google gave 25 AI playtesters different jobs in a cycling game. One fix stopped X-Ray mode from blurring the bike.
 

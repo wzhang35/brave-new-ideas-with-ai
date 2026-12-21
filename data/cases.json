@@ -1,5 +1,68 @@
 [
   {
+    "id": "robot-wrist-camera-vase",
+    "interests": [
+      "real-world",
+      "experiments"
+    ],
+    "resources": [],
+    "group": "challenge",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@OpenAI",
+    "source_language": "en",
+    "source_date": "2026-12-21",
+    "added_on": "2026-12-22",
+    "url": "https://x.com/OpenAI/status/2135014457265009092",
+    "title": "A robot rights a tilting vase",
+    "preview": "A vase tilted as the robot lifted it from a 3D printer. The robot aimed its other wrist camera at the vase, then straightened it.",
+    "significance": "OpenAI gave GPT-Ada control of a two-armed robot to remove a vase from a 3D printer. The model used its free wrist camera for another angle when the vase tilted.",
+    "summary": "The 58-second video condenses approximately 73 minutes across four sessions, including connectivity interruptions. It shows one recovery in a lab setup.",
+    "result": {
+      "url": "https://openai.com/index/voyager/#robotics",
+      "label": "Read the lab notes",
+      "video": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/3014934c-cb06-4faf-aeec-eea423690de4.f24258a2.mp4",
+      "video_seconds": 58,
+      "github_video": "https://github.com/user-attachments/assets/34135a33-ca1c-4645-bab5-f4e3cd80a9e9"
+    }
+  },
+  {
+    "id": "rally-video-to-browser-racer",
+    "interests": [
+      "transformations",
+      "mashups"
+    ],
+    "resources": [
+      "live"
+    ],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@Ainthropos",
+    "source_language": "en",
+    "source_date": "2026-12-22",
+    "added_on": "2026-12-22",
+    "url": "https://x.com/Ainthropos/status/2135132454776090973",
+    "title": "Turn a rally clip into a racer",
+    "preview": "An AI-made rally clip became a browser game with keyboard steering, a handbrake, and rain on the windshield.",
+    "significance": "Ainthropos used OpenAI’s rally animation as a reference and asked GPT-6.3 Astra to turn it into a playable game. The author reports a three-hour build with custom WebGL2 code, six generated textures, and 15 generated sounds.",
+    "summary": "Run the browser build and use WASD or the arrow keys to drive. Use Space for the handbrake.",
+    "result": {
+      "url": "https://ainthropos.itch.io/agi-racer",
+      "label": "Drive the browser build",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135127257949552640/img/A2iOVijxIy5nzW9Y.jpg",
+      "image_size": [
+        1200,
+        675
+      ],
+      "alt": "AGI Racer’s cockpit view on a wet forest road"
+    },
+    "followup": {
+      "url": "https://x.com/OpenAI/status/2135014455620846027",
+      "label": "See the reference animation"
+    }
+  },
+  {
     "id": "pelican-playtest",
     "interests": [
       "critic"
