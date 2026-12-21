@@ -137,37 +137,6 @@
     "preview": "A cat lifts off on a banana. The AI that made the shot shows the original drawing, moving cutout and patched background side by side."
   },
   {
-    "id": "desk-glare",
-    "interests": [
-      "real-world",
-      "experiments"
-    ],
-    "resources": [],
-    "group": "challenge",
-    "task": "life",
-    "evidence": "artifact",
-    "author": "@_hansonw",
-    "source_language": "en",
-    "source_date": "2026-12-13",
-    "added_on": "2026-12-14",
-    "url": "https://x.com/_hansonw/status/2131932917278654816",
-    "title": "How far should I lower the blinds?",
-    "significance": "Hanson Wen supplied his location, a LiDAR scan of the room and seven reference photos. Codex asked how high his eyes were while seated.",
-    "summary": "Wen filled a gap between windows across the street with glass in the simulation. A 40-minute break from glare around noon disappeared. In the video, the desk getting tidy marks the switch from real footage to the model.",
-    "result": {
-      "url": "https://x.com/_hansonw/status/2131932920793403749",
-      "label": "Compare heights",
-      "video": "https://video.twimg.com/amplify_video/2131931866307670016/vid/avc1/1200x1200/pRcEIjuuLBteFH7L.mp4?tag=29",
-      "video_seconds": 17,
-      "github_video": "https://github.com/user-attachments/assets/d3418782-dd56-472e-94ce-2755cb5edb50"
-    },
-    "followup": {
-      "url": "https://x.com/_hansonw/status/2131932922471207216",
-      "label": "Why could the blind go back up at noon?"
-    },
-    "preview": "In Astra’s room simulation, a 37 cm drop kept sun off the screens and out of his eyes. Shading the whole desk took 133 cm."
-  },
-  {
     "id": "hidden-pen-motion",
     "interests": [
       "experiments"
@@ -286,40 +255,6 @@
     "preview": "An AI reviewing a Blender scene spotted two details at a noodle stall. The strips were too evenly spaced and the flour had no palm marks."
   },
   {
-    "id": "scroll-animation-checkpoints",
-    "interests": [
-      "behind-scenes",
-      "transformations"
-    ],
-    "resources": [
-      "live",
-      "source"
-    ],
-    "group": "make",
-    "task": "build",
-    "evidence": "artifact",
-    "author": "@amananimates",
-    "source_language": "en",
-    "source_date": "2026-12-09",
-    "added_on": "2026-12-11",
-    "url": "https://x.com/amananimates/status/2130557239794794876",
-    "title": "A storefront you scroll like a film",
-    "significance": "The Scrolltide skill starts Claude from the working source and assets of a published build and adapts it to a new brief. NAÏADE’s 481-frame sequence reveals product cards as you scroll.",
-    "summary": "The skill captures screenshots at 0%, 25%, 50%, 75% and 100% scroll on desktop and phone. Matching shots help flag a stalled pinned animation. It also checks for horizontal overflow and broken assets.",
-    "result": {
-      "url": "https://www.scrolltide.co/templates/naiade",
-      "label": "Open the storefront",
-      "video": "https://pub-1e5b4001b36b47e28e6a2fb775966a79.r2.dev/previews/naiade.mp4",
-      "video_seconds": 31,
-      "github_video": "https://github.com/user-attachments/assets/4c82e404-f7e0-44b2-8cc9-37392ddffcf1"
-    },
-    "followup": {
-      "url": "https://github.com/scrolltide/ai-studio-skill",
-      "label": "Get the open-source Claude skill"
-    },
-    "preview": "Nano Banana 3 made the visuals. Claude built a storefront where scrolling moves the camera from a night pool to jewelry close-ups."
-  },
-  {
     "id": "paper-claim-verification",
     "interests": [
       "critic"
@@ -369,7 +304,7 @@
     "source_date": "2026-12-06",
     "added_on": "2026-12-08",
     "url": "https://x.com/MinLiBuilds/status/2129599511073116492",
-    "title": "A 3D modeling spec from video",
+    "title": "One Clip, Two 3D Jellyfish",
     "significance": "Claude turned a video of an imaginary sea creature into a modeling spec for its shape, layered details and motion. Two models used that same spec to build distinct Three.js jellyfish.",
     "summary": "The published spec attaches details to coordinates on one moving surface so they can follow the bell as it contracts. The video shows a dark, dotted bell with thin dangling strands on one side and a translucent bell with broad ruffles on the other. The runs shown used different model setups.",
     "result": {
@@ -539,7 +474,7 @@
     "added_on": "2026-12-03",
     "collection": "initial-2026-12-03",
     "url": "https://x.com/dhvanil/status/2118756173721575767",
-    "title": "Claude paints with a robot",
+    "title": "Robot paints, mixes its own colors",
     "significance": "Between painting passes, the robot diluted three pigments with water to make two lighter shades of each. Claude measured the six shades’ lightness from a photograph.",
     "summary": "The robot painted the autumn tree in 303 brushstrokes. The first stroke to the last took 4 hours and 13 minutes.",
     "result": {

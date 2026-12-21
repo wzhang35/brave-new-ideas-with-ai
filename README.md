@@ -10,24 +10,22 @@ Explore real projects, interactive demos and ideas worth stealing.
 - <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
 - <a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a>
 
-<details><summary>Quick scan · Latest cases (19)</summary>
+<details><summary>Quick scan · Latest cases (17)</summary>
 <ul>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
-<li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-hidden-pen-motion">Can AI read hidden handwriting?</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
-<li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
-<li><a href="#case-creature-geometry-spec">A 3D modeling spec from video</a></li>
+<li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
-<li><a href="#case-watercolor-tree">Claude paints with a robot</a></li>
+<li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
@@ -37,20 +35,18 @@ Explore real projects, interactive demos and ideas worth stealing.
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (6)</summary>
+<details><summary>Mind-bending experiments (5)</summary>
 <ul>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
-<li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-hidden-pen-motion">Can AI read hidden handwriting?</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (5)</summary>
+<details><summary>Creative transformations (4)</summary>
 <ul>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
-<li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
@@ -59,11 +55,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (3)</summary>
+<details><summary>AI in the real world (2)</summary>
 <ul>
-<li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
-<li><a href="#case-watercolor-tree">Claude paints with a robot</a></li>
+<li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 </ul></details>
 <details><summary>AI as a critic (3)</summary>
 <ul>
@@ -71,12 +66,11 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (4)</summary>
+<details><summary>Behind the scenes (3)</summary>
 <ul>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
-<li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
-<li><a href="#case-creature-geometry-spec">A 3D modeling spec from video</a></li>
+<li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 </ul></details>
 <details><summary>Discovery &amp; exploration (2)</summary>
 <ul>
@@ -85,15 +79,14 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 <details><summary>AI vs. AI (2)</summary>
 <ul>
-<li><a href="#case-creature-geometry-spec">A 3D modeling spec from video</a></li>
+<li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (5)</summary>
+<details><summary>Live demos (4)</summary>
 <ul>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
-<li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
@@ -105,10 +98,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (4)</summary>
+<details><summary>Open source (3)</summary>
 <ul>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
-<li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 </ul></details>
@@ -119,18 +111,16 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (13)</summary>
+<details><summary>Inline videos (11)</summary>
 <ul>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
-<li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-hidden-pen-motion">Can AI read hidden handwriting?</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
-<li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
-<li><a href="#case-creature-geometry-spec">A 3D modeling spec from video</a></li>
+<li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
-<li><a href="#case-watercolor-tree">Claude paints with a robot</a></li>
+<li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
@@ -220,25 +210,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-desk-glare"></a><strong>How far should I lower the blinds?</strong> ·&nbsp;<a href="https://x.com/_hansonw/status/2131932917278654816">@_hansonw</a><br>In Astra’s room simulation, a 37 cm drop kept sun off the screens and out of his eyes. Shading the whole desk took 133 cm.
-
-  <div><a id="media-desk-glare"><div><video src="https://github.com/user-attachments/assets/d3418782-dd56-472e-94ce-2755cb5edb50" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://x.com/_hansonw/status/2131932920793403749">Compare heights</a></p>
-
-  <p>Hanson Wen supplied his location, a LiDAR scan of the room and seven reference photos. Codex asked how high his eyes were while seated.</p>
-
-  <p>Wen filled a gap between windows across the street with glass in the simulation. A 40-minute break from glare around noon disappeared. In the video, the desk getting tidy marks the switch from real footage to the model.</p>
-
-  <p><a href="https://x.com/_hansonw/status/2131932922471207216">Why could the blind go back up at noon?</a></p>
-
-  <p>2026-12-13 · <a href="https://video.twimg.com/amplify_video/2131931866307670016/vid/avc1/1200x1200/pRcEIjuuLBteFH7L.mp4?tag=29">Original video</a></p>
-
-  </details>
-
 - <a id="case-hidden-pen-motion"></a><strong>Can AI read hidden handwriting?</strong> ·&nbsp;<a href="https://x.com/techguyver/status/2131599554143510807">@techguyver</a><br>The pen tip stayed out of sight. From video and audio, the model guessed all four words in the notebook and gave the guess low confidence.
 
   <div><a id="media-hidden-pen-motion"><div><video src="https://github.com/user-attachments/assets/72376688-5ef5-471a-8456-df903c3637b2" controls></video></div></a></div>
@@ -315,25 +286,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-scroll-animation-checkpoints"></a><strong>A storefront you scroll like a film</strong> ·&nbsp;<a href="https://x.com/amananimates/status/2130557239794794876">@amananimates</a><br>Nano Banana 3 made the visuals. Claude built a storefront where scrolling moves the camera from a night pool to jewelry close-ups.
-
-  <div><a id="media-scroll-animation-checkpoints"><div><video src="https://github.com/user-attachments/assets/4c82e404-f7e0-44b2-8cc9-37392ddffcf1" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://www.scrolltide.co/templates/naiade">Open the storefront</a></p>
-
-  <p>The Scrolltide skill starts Claude from the working source and assets of a published build and adapts it to a new brief. NAÏADE’s 481-frame sequence reveals product cards as you scroll.</p>
-
-  <p>The skill captures screenshots at 0%, 25%, 50%, 75% and 100% scroll on desktop and phone. Matching shots help flag a stalled pinned animation. It also checks for horizontal overflow and broken assets.</p>
-
-  <p><a href="https://github.com/scrolltide/ai-studio-skill">Get the open-source Claude skill</a></p>
-
-  <p>2026-12-09 · <a href="https://pub-1e5b4001b36b47e28e6a2fb775966a79.r2.dev/previews/naiade.mp4">Original video</a></p>
-
-  </details>
-
 - <a id="case-paper-claim-verification"></a><strong>Check paper claims against code</strong> ·&nbsp;<a href="https://x.com/CommunismHaruh1/status/2130687171107668111">@CommunismHaruh1</a><br>The paper says to replay training examples every 10 steps. The default config says every step. PaperDoctor puts the two side by side.
 
   <img src="https://paperdoctor.github.io/assets/interface.png" alt="PaperDoctor highlights the paper’s replay schedule next to the default config and a warning about a possible experiment override" width="608" height="342">
@@ -353,7 +305,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-creature-geometry-spec"></a><strong>A 3D modeling spec from video</strong> ·&nbsp;<a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Claude turned a creature video into rules for shape and motion. Two models used those rules to build different 3D jellyfish.
+- <a id="case-creature-geometry-spec"></a><strong>One Clip, Two 3D Jellyfish</strong> ·&nbsp;<a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Claude turned a creature video into rules for shape and motion. Two models used those rules to build different 3D jellyfish.
 
   <div><a id="media-creature-geometry-spec"><div><video src="https://github.com/user-attachments/assets/225df7ce-f985-4207-9244-726ad3d68636" controls></video></div></a></div>
 
@@ -444,7 +396,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-watercolor-tree"></a><strong>Claude paints with a robot</strong> ·&nbsp;<a href="https://x.com/dhvanil/status/2118756173721575767">@dhvanil</a><br>Around 4 a.m., Claude mixed six shades and checked them with a camera. By morning, the robot had finished an autumn watercolor.
+- <a id="case-watercolor-tree"></a><strong>Robot paints, mixes its own colors</strong> ·&nbsp;<a href="https://x.com/dhvanil/status/2118756173721575767">@dhvanil</a><br>Around 4 a.m., Claude mixed six shades and checked them with a camera. By morning, the robot had finished an autumn watercolor.
 
   <div><a id="media-watercolor-tree"><div><video src="https://github.com/user-attachments/assets/644b771e-aa99-4a90-b16d-c7995561b04d" controls></video></div></a></div>
 
