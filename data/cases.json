@@ -103,39 +103,6 @@
     ]
   },
   {
-    "id": "walk-beyond-the-camera",
-    "interests": [
-      "transformations"
-    ],
-    "resources": [
-      "live",
-      "prompt"
-    ],
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@iVinay",
-    "source_language": "en",
-    "source_date": "2026-12-14",
-    "added_on": "2026-12-14",
-    "url": "https://x.com/iVinay/status/2132196698084807115",
-    "title": "iPhone video to walkable 3D street",
-    "significance": "One prompt turned Vinay’s 29.5-second iPhone walk through San Francisco into a 4.3 MB webpage you can walk around in. The video puts the phone footage on the left and the AI-built street on the right. In the final three seconds, the 3D view follows a route his camera never took.",
-    "summary": "In the interactive demo, open Compare and advance to frame 3 of 9. Look for the lamppost and blue sedan in both views. The car’s shape changes, but it’s in roughly the same spot. Choose View in 3D to leave the camera’s route.",
-    "result": {
-      "url": "https://duboce-walk.layerpath.chatgpt.site/",
-      "label": "Walk down the street",
-      "video": "https://video.twimg.com/amplify_video/2132194232295436288/vid/avc1/1080x960/QpaHnIoemANvxhCV.mp4?tag=29",
-      "video_seconds": 20,
-      "github_video": "https://github.com/user-attachments/assets/856e1f0a-be41-480b-b4d9-f505b145daa7"
-    },
-    "followup": {
-      "url": "https://x.com/iVinay/status/2132196699594768424",
-      "label": "See the prompt and the author’s camera estimates"
-    },
-    "preview": "One prompt turned a 29.5-second iPhone clip into a walkable 3D street. The last three seconds show an unfilmed route."
-  },
-  {
     "id": "animation-layer-breakdown",
     "interests": [
       "behind-scenes",

@@ -10,12 +10,11 @@ Explore real projects, interactive demos and ideas worth stealing.
 - <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
 - <a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a>
 
-<details><summary>Quick scan · Latest cases (20)</summary>
+<details><summary>Quick scan · Latest cases (19)</summary>
 <ul>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
-<li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-hidden-pen-motion">Can AI read hidden handwriting?</a></li>
@@ -47,9 +46,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (6)</summary>
+<details><summary>Creative transformations (5)</summary>
 <ul>
-<li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
@@ -92,19 +90,17 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (6)</summary>
+<details><summary>Live demos (5)</summary>
 <ul>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
-<li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-scroll-animation-checkpoints">A storefront you scroll like a film</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Prompts &amp; excerpts (5)</summary>
+<details><summary>Prompts &amp; excerpts (4)</summary>
 <ul>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
-<li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
@@ -123,11 +119,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (14)</summary>
+<details><summary>Inline videos (13)</summary>
 <ul>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
-<li><a href="#case-walk-beyond-the-camera">iPhone video to walkable 3D street</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-hidden-pen-motion">Can AI read hidden handwriting?</a></li>
@@ -203,25 +198,6 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p>André Piske tried it in Portuguese. He reported a near match after telling the model which language he had used. · <a href="https://x.com/andrepiske/status/2133630609649975694">@andrepiske</a></p>
 
   <p>2026-12-17 · <a href="https://video.twimg.com/amplify_video/2133458636609609729/vid/avc1/1280x720/S4VvomWAXTajzEvm.mp4?tag=29">Original video</a></p>
-
-  </details>
-
-- <a id="case-walk-beyond-the-camera"></a><strong>iPhone video to walkable 3D street</strong> ·&nbsp;<a href="https://x.com/iVinay/status/2132196698084807115">@iVinay</a><br>One prompt turned a 29.5-second iPhone clip into a walkable 3D street. The last three seconds show an unfilmed route.
-
-  <div><a id="media-walk-beyond-the-camera"><div><video src="https://github.com/user-attachments/assets/856e1f0a-be41-480b-b4d9-f505b145daa7" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://duboce-walk.layerpath.chatgpt.site/">Walk down the street</a></p>
-
-  <p>One prompt turned Vinay’s 29.5-second iPhone walk through San Francisco into a 4.3 MB webpage you can walk around in. The video puts the phone footage on the left and the AI-built street on the right. In the final three seconds, the 3D view follows a route his camera never took.</p>
-
-  <p>In the interactive demo, open Compare and advance to frame 3 of 9. Look for the lamppost and blue sedan in both views. The car’s shape changes, but it’s in roughly the same spot. Choose View in 3D to leave the camera’s route.</p>
-
-  <p><a href="https://x.com/iVinay/status/2132196699594768424">See the prompt and the author’s camera estimates</a></p>
-
-  <p>2026-12-14 · <a href="https://video.twimg.com/amplify_video/2132194232295436288/vid/avc1/1080x960/QpaHnIoemANvxhCV.mp4?tag=29">Original video</a></p>
 
   </details>
 
