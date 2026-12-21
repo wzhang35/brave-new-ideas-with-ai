@@ -14,12 +14,12 @@
     "source_date": "2026-12-18",
     "added_on": "2026-12-21",
     "url": "https://x.com/claudeai/status/2133949120301912506",
-    "title": "Rehearse a sky made of fabric",
-    "preview": "Boris Acket fed his stage control signals into a 3D preview and tuned how two sheets of fabric would move before hanging them.",
-    "summary": "Acket used Claude Code to build a 3D sketch that accepted his usual OSC signals. The film shows the tuning interface and the finished installation. The crew still iterated with real air and fabric in the hall.",
+    "title": "Preview a fabric installation",
+    "preview": "Before hanging two giant fabric sheets, Boris Acket used AI to build a 3D preview driven by his existing stage control signals.",
+    "summary": "The preview accepted Acket’s usual OSC control signals and let him adjust how the virtual cloth responded. The film shows the interface and the installed fabric moving overhead. His team also rehearsed with real wind and fabric in the hall.",
     "result": {
       "url": "https://www.youtube.com/watch?v=Aq1eIkQQNfk&t=151s",
-      "label": "Watch the simulation and the installation",
+      "label": "Watch the 3D preview at 2:31",
       "image": "https://pbs.twimg.com/media/HZ1PfZSWQAA1jwk.jpg",
       "alt": "A person stands beneath the two suspended fabric sheets in EINDER",
       "image_size": [
@@ -67,33 +67,6 @@
     "followup": {
       "url": "https://github.com/simonw/datasette.io/tree/main/videos",
       "label": "Browse the transcript source"
-    }
-  },
-  {
-    "id": "live-camera-catches-a-lunge",
-    "interests": [
-      "critic",
-      "real-world"
-    ],
-    "resources": [],
-    "group": "challenge",
-    "task": "life",
-    "evidence": "artifact",
-    "author": "@nateherk",
-    "source_language": "en",
-    "source_date": "2026-12-19",
-    "added_on": "2026-12-21",
-    "url": "https://x.com/nateherk/status/2134016640677274017",
-    "title": "Catch a lunge mid-squat set",
-    "preview": "Nate Herk asked AI to count full squats. It called out a shallow rep, then interrupted when he switched to a lunge without speaking.",
-    "summary": "Herk used GPT-Live 1.2 in a custom live camera page and asked it to count complete reps and speak up when he broke the rule. In another test in the same video, it stalled when the guitar neck went out of view.",
-    "result": {
-      "url": "https://www.youtube.com/watch?v=cBf_vImVP10&t=57s",
-      "label": "Watch the unannounced switch"
-    },
-    "followup": {
-      "url": "https://www.youtube.com/watch?v=cBf_vImVP10&t=411s",
-      "label": "Watch the guitar test"
     }
   },
   {

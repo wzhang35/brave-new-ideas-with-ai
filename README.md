@@ -12,8 +12,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
-<li><a href="#case-live-camera-catches-a-lunge">Catch a lunge mid-squat set</a></li>
-<li><a href="#case-fabric-sky-rehearsal">Rehearse a sky made of fabric</a></li>
+<li><a href="#case-fabric-sky-rehearsal">Preview a fabric installation</a></li>
 <li><a href="#case-video-to-illustrated-transcript">Make video demos skimmable</a></li>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -32,6 +31,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-watercolor-tree">Claude paints with a robot</a></li>
+<li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
 
 <table>
@@ -62,24 +62,22 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (5)</summary>
+<details><summary>AI in the real world (4)</summary>
 <ul>
-<li><a href="#case-live-camera-catches-a-lunge">Catch a lunge mid-squat set</a></li>
-<li><a href="#case-fabric-sky-rehearsal">Rehearse a sky made of fabric</a></li>
+<li><a href="#case-fabric-sky-rehearsal">Preview a fabric installation</a></li>
 <li><a href="#case-desk-glare">How far should I lower the blinds?</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-watercolor-tree">Claude paints with a robot</a></li>
 </ul></details>
-<details><summary>AI as a critic (4)</summary>
+<details><summary>AI as a critic (3)</summary>
 <ul>
-<li><a href="#case-live-camera-catches-a-lunge">Catch a lunge mid-squat set</a></li>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
 <details><summary>Behind the scenes (6)</summary>
 <ul>
-<li><a href="#case-fabric-sky-rehearsal">Rehearse a sky made of fabric</a></li>
+<li><a href="#case-fabric-sky-rehearsal">Preview a fabric installation</a></li>
 <li><a href="#case-video-to-illustrated-transcript">Make video demos skimmable</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
@@ -155,31 +153,16 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 ## All cases
 
-- <a id="case-live-camera-catches-a-lunge"></a><strong>Catch a lunge mid-squat set</strong> ·&nbsp;<a href="https://x.com/nateherk/status/2134016640677274017">@nateherk</a><br>Nate Herk asked AI to count full squats. It called out a shallow rep, then interrupted when he switched to a lunge without speaking.
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://www.youtube.com/watch?v=cBf_vImVP10&amp;t=57s">Watch the unannounced switch</a></p>
-
-  <p>Herk used GPT-Live 1.2 in a custom live camera page and asked it to count complete reps and speak up when he broke the rule. In another test in the same video, it stalled when the guitar neck went out of view.</p>
-
-  <p><a href="https://www.youtube.com/watch?v=cBf_vImVP10&amp;t=411s">Watch the guitar test</a></p>
-
-  <p>2026-12-19</p>
-
-  </details>
-
-- <a id="case-fabric-sky-rehearsal"></a><strong>Rehearse a sky made of fabric</strong> ·&nbsp;<a href="https://x.com/claudeai/status/2133949120301912506">@claudeai</a><br>Boris Acket fed his stage control signals into a 3D preview and tuned how two sheets of fabric would move before hanging them.
+- <a id="case-fabric-sky-rehearsal"></a><strong>Preview a fabric installation</strong> ·&nbsp;<a href="https://x.com/claudeai/status/2133949120301912506">@claudeai</a><br>Before hanging two giant fabric sheets, Boris Acket used AI to build a 3D preview driven by his existing stage control signals.
 
   <img src="https://pbs.twimg.com/media/HZ1PfZSWQAA1jwk.jpg" alt="A person stands beneath the two suspended fabric sheets in EINDER" width="524" height="360">
 
   <details>
   <summary>More details</summary>
 
-  <p><a href="https://www.youtube.com/watch?v=Aq1eIkQQNfk&amp;t=151s">Watch the simulation and the installation</a></p>
+  <p><a href="https://www.youtube.com/watch?v=Aq1eIkQQNfk&amp;t=151s">Watch the 3D preview at 2:31</a></p>
 
-  <p>Acket used Claude Code to build a 3D sketch that accepted his usual OSC signals. The film shows the tuning interface and the finished installation. The crew still iterated with real air and fabric in the hall.</p>
+  <p>The preview accepted Acket’s usual OSC control signals and let him adjust how the virtual cloth responded. The film shows the interface and the installed fabric moving overhead. His team also rehearsed with real wind and fabric in the hall.</p>
 
   <p><a href="https://x.com/seanxthielen/status/2133974107972575362">Read how the team rehearsed in the hall</a></p>
 
