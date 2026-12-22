@@ -10,9 +10,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 - <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
 - <a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a>
 
-<details><summary>Quick scan · Latest cases (19)</summary>
+<details><summary>Quick scan · Latest cases (18)</summary>
 <ul>
-<li><a href="#case-rally-video-to-browser-racer">Turn a rally clip into a racer</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -46,17 +45,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (5)</summary>
+<details><summary>Creative transformations (4)</summary>
 <ul>
-<li><a href="#case-rally-video-to-browser-racer">Turn a rally clip into a racer</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (3)</summary>
+<details><summary>Unexpected mashups (2)</summary>
 <ul>
-<li><a href="#case-rally-video-to-browser-racer">Turn a rally clip into a racer</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
@@ -90,9 +87,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (5)</summary>
+<details><summary>Live demos (4)</summary>
 <ul>
-<li><a href="#case-rally-video-to-browser-racer">Turn a rally clip into a racer</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
@@ -139,25 +135,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
-
-- <a id="case-rally-video-to-browser-racer"></a><strong>Turn a rally clip into a racer</strong> ·&nbsp;<a href="https://x.com/Ainthropos/status/2135132454776090973">@Ainthropos</a><br>An AI-made rally clip became a browser game with keyboard steering, a handbrake, and rain on the windshield.
-
-  <img src="https://pbs.twimg.com/amplify_video_thumb/2135127257949552640/img/A2iOVijxIy5nzW9Y.jpg" alt="AGI Racer’s cockpit view on a wet forest road" width="608" height="342">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://ainthropos.itch.io/agi-racer">Drive the browser build</a></p>
-
-  <p>Ainthropos used OpenAI’s rally animation as a reference and asked GPT-6.3 Astra to turn it into a playable game. The author reports a three-hour build with custom WebGL2 code, six generated textures, and 15 generated sounds.</p>
-
-  <p>Run the browser build and use WASD or the arrow keys to drive. Use Space for the handbrake.</p>
-
-  <p><a href="https://x.com/OpenAI/status/2135014455620846027">See the reference animation</a></p>
-
-  <p>2026-12-22</p>
-
-  </details>
 
 - <a id="case-robot-wrist-camera-vase"></a><strong>A robot rights a tilting vase</strong> ·&nbsp;<a href="https://x.com/OpenAI/status/2135014457265009092">@OpenAI</a><br>A vase tilted as the robot lifted it from a 3D printer. The robot aimed its other wrist camera at the vase, then straightened it.
 

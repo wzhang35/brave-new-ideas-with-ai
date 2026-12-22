@@ -27,42 +27,6 @@
     }
   },
   {
-    "id": "rally-video-to-browser-racer",
-    "interests": [
-      "transformations",
-      "mashups"
-    ],
-    "resources": [
-      "live"
-    ],
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@Ainthropos",
-    "source_language": "en",
-    "source_date": "2026-12-22",
-    "added_on": "2026-12-22",
-    "url": "https://x.com/Ainthropos/status/2135132454776090973",
-    "title": "Turn a rally clip into a racer",
-    "preview": "An AI-made rally clip became a browser game with keyboard steering, a handbrake, and rain on the windshield.",
-    "significance": "Ainthropos used OpenAI’s rally animation as a reference and asked GPT-6.3 Astra to turn it into a playable game. The author reports a three-hour build with custom WebGL2 code, six generated textures, and 15 generated sounds.",
-    "summary": "Run the browser build and use WASD or the arrow keys to drive. Use Space for the handbrake.",
-    "result": {
-      "url": "https://ainthropos.itch.io/agi-racer",
-      "label": "Drive the browser build",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135127257949552640/img/A2iOVijxIy5nzW9Y.jpg",
-      "image_size": [
-        1200,
-        675
-      ],
-      "alt": "AGI Racer’s cockpit view on a wet forest road"
-    },
-    "followup": {
-      "url": "https://x.com/OpenAI/status/2135014455620846027",
-      "label": "See the reference animation"
-    }
-  },
-  {
     "id": "pelican-playtest",
     "interests": [
       "critic"
