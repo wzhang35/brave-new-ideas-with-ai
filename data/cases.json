@@ -1,5 +1,32 @@
 [
   {
+    "id": "gravity-grip-phone-stand",
+    "interests": [
+      "real-world",
+      "experiments"
+    ],
+    "resources": [],
+    "group": "make",
+    "task": "life",
+    "evidence": "artifact",
+    "author": "@vm3jp6u04",
+    "source_language": "en",
+    "source_date": "2026-12-22",
+    "added_on": "2026-12-23",
+    "url": "https://x.com/vm3jp6u04/status/2135301338250743840",
+    "title": "A stand that grips by gravity",
+    "preview": "AI designed six screw-free parts from one prompt. Rest a phone on the printed stand and its weight closes the arms.",
+    "significance": "A request for a screw-free phone stand yielded a printable linkage. The phone pushes down on a cradle, which draws the side arms inward. Lifting the phone releases them.",
+    "summary": "The maker says Claude 3D Builds exported six parts as a 3MF in about 17 minutes without manual edits. They printed the parts in PLA on a Bambu Lab H2S. The 17-second video shows the assembled stand gripping and releasing one phone.",
+    "result": {
+      "url": "https://x.com/vm3jp6u04/status/2135219993134694672",
+      "label": "Watch the design preview",
+      "video": "https://video.twimg.com/amplify_video/2135301004002496512/vid/avc1/1080x1920/ZeYwxickT6TTYodK.mp4?tag=29",
+      "video_seconds": 17,
+      "github_video": "https://github.com/user-attachments/assets/ae4cb66e-5cb8-4d4c-a1c7-1b195f4acd37"
+    }
+  },
+  {
     "id": "robot-wrist-camera-vase",
     "interests": [
       "real-world",
