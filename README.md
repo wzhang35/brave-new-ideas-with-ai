@@ -10,8 +10,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 - <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
 - <a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a>
 
-<details><summary>Quick scan · Latest cases (19)</summary>
+<details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
+<li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
+<li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
@@ -30,15 +32,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
-<li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (7)</summary>
+<details><summary>Mind-bending experiments (8)</summary>
 <ul>
+<li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -47,8 +49,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (4)</summary>
+<details><summary>Creative transformations (5)</summary>
 <ul>
+<li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
@@ -59,8 +62,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (4)</summary>
+<details><summary>AI in the real world (5)</summary>
 <ul>
+<li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
@@ -72,8 +76,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (3)</summary>
+<details><summary>Behind the scenes (4)</summary>
 <ul>
+<li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
@@ -104,8 +109,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (3)</summary>
+<details><summary>Open source (4)</summary>
 <ul>
+<li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
@@ -117,8 +123,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (13)</summary>
+<details><summary>Inline videos (15)</summary>
 <ul>
+<li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
+<li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -139,6 +147,42 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
+
+- <a id="case-football-corner-3d-replay"></a><strong>Replay a corner in 3D</strong> ·&nbsp;<a href="https://x.com/ailker/status/2135801733833965569">@ailker</a><br>AI rebuilt a Spurs corner as a 3D replay. The demo changes camera angles and simulates a defender marking from the front.
+
+  <div><a id="media-football-corner-3d-replay"><div><video src="https://github.com/user-attachments/assets/662be949-e6d8-4a49-a5ab-4a4e11f47703" controls></video></div></a></div>
+
+  <details>
+  <summary>More details</summary>
+
+  <p>Ilker used GPT-Ada via OpenAI Voyager and fal MCP to reconstruct a Hull City–Tottenham corner. The video shows the original play, a 3D view from other angles, and an alternative where John Egan marks from the front.</p>
+
+  <p>The demo credits SAM 3D Body for tracking poses. Ilker says he built the simulator in 24 hours. The alternative is labeled as a simulation. Ilker&#x27;s earlier Retake project documents a related workflow for reconstructing a clip and placing new cameras.</p>
+
+  <p><a href="https://github.com/ilkerzg/retake">See Ilker’s related camera workflow</a></p>
+
+  <p>2026-12-24 · <a href="https://video.twimg.com/amplify_video/2135800349780750336/vid/avc1/1280x720/T_FAdQ3IHjDxU1DF.mp4?tag=29">Original video</a></p>
+
+  </details>
+
+- <a id="case-kiln-chat-to-3d-print"></a><strong>3D print from a chat</strong> ·&nbsp;<a href="https://x.com/Kiln3d/status/2135828411369349309">@Kiln3d</a><br>A two-piece toy goes from a Claude sketch to a real print. The maker approves the job in chat and watches the printer camera there.
+
+  <div><a id="media-kiln-chat-to-3d-print"><div><video src="https://github.com/user-attachments/assets/3ca6fa54-4ec3-4136-95ef-f5be7b1b201f" controls></video></div></a></div>
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://github.com/codeofaxel/Kiln">Browse the source</a></p>
+
+  <p>Kiln’s demo starts with a toy plug and socket drawn in Claude 3D Builds. Kiln asks for confirmation before sending the print to a P3C. The same chat shows the camera and print progress.</p>
+
+  <p>The developer shows the two finished pieces fitting together. To use a personal printer, Kiln’s setup guide calls for a local installation on a computer near the printer.</p>
+
+  <p><a href="https://www.kiln3d.com/install">See the printer setup</a></p>
+
+  <p>2026-12-24 · <a href="https://video.twimg.com/amplify_video/2135826448414130176/vid/avc1/1280x720/zIoU-bAOaTQz_pYq.mp4?tag=29">Original video</a></p>
+
+  </details>
 
 - <a id="case-gravity-grip-phone-stand"></a><strong>A stand that grips by gravity</strong> ·&nbsp;<a href="https://x.com/vm3jp6u04/status/2135301338250743840">@vm3jp6u04</a><br>AI designed six screw-free parts from one prompt. Rest a phone on the printed stand and its weight closes the arms.
 
