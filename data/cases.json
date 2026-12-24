@@ -1,5 +1,88 @@
 [
   {
+    "id": "cow-wind-tunnel",
+    "interests": [
+      "experiments",
+      "transformations"
+    ],
+    "resources": [
+      "live"
+    ],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@gokayfem",
+    "source_language": "en",
+    "url": "https://x.com/gokayfem/status/2136043978588057937",
+    "title": "A wind tunnel for a cow",
+    "preview": "AI turned a cow wind-tunnel clip into a shader simulation. Jump to the moment its hooves slip or its front load drops to zero.",
+    "significance": "Gökay used GPT-6.3 Astra and his Shader Skills library to turn a reference clip into a rendered simulation with synchronized drag and hoof-load readings. Jump to Slip at 6.67 s or Lift at 7.44 s to compare the two stages.",
+    "summary": "The inspector plays a render with per-frame data. The code uses tuned assumptions for drag and contact forces. Reuse the setup by pairing a reference clip with an explicit model and an inspector for key transitions.",
+    "result": {
+      "url": "https://gokayfem.github.io/holstein-flow/Inspect.html",
+      "label": "Inspect slip and lift",
+      "video": "https://raw.githubusercontent.com/gokayfem/holstein-flow/main/Holstein-Flow.mp4",
+      "video_seconds": 11,
+      "github_video": "https://github.com/user-attachments/assets/3ef83e5d-66e9-40a1-818e-44818fb42bd4"
+    },
+    "followup": {
+      "url": "https://github.com/gokayfem/holstein-flow",
+      "label": "See the shaders and assumptions"
+    },
+    "reuse": [
+      {
+        "author": "@IronSteveZhou",
+        "url": "https://x.com/IronSteveZhou/status/2135986880110055849",
+        "summary": "A parallel remake of the same clip used one Python script and a 2D vorticity solver.",
+        "result_url": "https://github.com/YangZhou08/randomcowsim",
+        "result_label": "See the Python version"
+      }
+    ],
+    "source_date": "2026-12-24",
+    "added_on": "2026-12-25"
+  },
+  {
+    "id": "editable-scarf-shot",
+    "interests": [
+      "behind-scenes",
+      "transformations"
+    ],
+    "resources": [
+      "prompt"
+    ],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@OpenAI",
+    "source_language": "en",
+    "url": "https://x.com/OpenAI/status/2135793038618436025",
+    "title": "Build an editable scarf shot",
+    "preview": "AI built a 7,488-point scarf that snags on a goat's horns. A Blender remake shows how to recolor the scarf without moving the scene.",
+    "significance": "GPT-Ada directed the forces that carry the scarf from a market stall to a goat's horns in one continuous simulation. The study exposes separate controls for the cloth, camera and fabric pattern.",
+    "summary": "Ask for an editable scene, named objects, build scripts and a render. Then change one property by hand and render the same frame to check the handoff.",
+    "excerpt": "Carry a red scarf from a market stall to a mountain goat’s horns.",
+    "result": {
+      "url": "https://openai.com/index/animating-worlds/#from-code-to-screen",
+      "label": "Compare the scene and materials",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2135793005504454656/img/pmLXL_SCFAob6YC-.jpg",
+      "image_link": "https://x.com/OpenAI/status/2135793038618436025",
+      "alt": "A red scarf folds and twists in the wind above a market stall",
+      "image_size": [
+        1200,
+        675
+      ]
+    },
+    "reuse": [
+      {
+        "author": "JP Caparas",
+        "url": "https://news.sulat.com/2026/12/24/gpt-ada-animation/#test",
+        "summary": "Caparas, an OpenAI ambassador, repeated the task with GPT-6.3 Astra and Blender, then recolored the scarf by hand. The .blend file, scripts and prompt are available in the write-up."
+      }
+    ],
+    "source_date": "2026-12-24",
+    "added_on": "2026-12-25"
+  },
+  {
     "id": "football-corner-3d-replay",
     "interests": [
       "transformations",
