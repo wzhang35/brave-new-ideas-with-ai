@@ -13,6 +13,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
+<li><a href="#case-reindeer-in-the-lens">Turn tree lights into reindeer</a></li>
+<li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
+<li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
@@ -29,17 +32,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
-<li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
-<li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
-<li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (9)</summary>
+<details><summary>Mind-bending experiments (10)</summary>
 <ul>
+<li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
@@ -61,13 +62,17 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (2)</summary>
+<details><summary>Unexpected mashups (4)</summary>
 <ul>
+<li><a href="#case-reindeer-in-the-lens">Turn tree lights into reindeer</a></li>
+<li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (5)</summary>
+<details><summary>AI in the real world (7)</summary>
 <ul>
+<li><a href="#case-reindeer-in-the-lens">Turn tree lights into reindeer</a></li>
+<li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
@@ -89,8 +94,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 </ul></details>
-<details><summary>Discovery &amp; exploration (2)</summary>
+<details><summary>Discovery &amp; exploration (3)</summary>
 <ul>
+<li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 </ul></details>
@@ -101,8 +107,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (5)</summary>
+<details><summary>Live demos (6)</summary>
 <ul>
+<li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
@@ -126,8 +133,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 </ul></details>
-<details><summary>Remixed by others (6)</summary>
+<details><summary>Remixed by others (7)</summary>
 <ul>
+<li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
@@ -178,6 +186,57 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p><a href="https://github.com/gokayfem/conceptual-smooth-rigging/blob/main/prompts/character-environment.md">Try the scene-contact prompt</a></p>
 
   <p>2026-12-26 · <a href="https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior.mp4">Original video</a></p>
+
+  </details>
+
+- <a id="case-reindeer-in-the-lens"></a><strong>Turn tree lights into reindeer</strong> ·&nbsp;<a href="https://x.com/gcduncombe/status/2135750525974966272">@gcduncombe</a><br>AI designed a lens mount and laser-cut masks. Slip a mask in front of the camera and actual Christmas tree lights turn into reindeer.
+
+  <img src="https://pbs.twimg.com/amplify_video_thumb/2135562484173942784/img/GKF2cLejAEbnVaMT.jpg" alt="Red, green and yellow reindeer formed by out-of-focus Christmas tree lights" width="288" height="360">
+
+  <details>
+  <summary>More details</summary>
+
+  <p>Gabi C. Duncombe used Claude 3D Builds to make a custom 3D-printed lens attachment and files for a laser cutter. The camera footage shows the mask sliding in and the effect it produces on the out-of-focus lights.</p>
+
+  <p>A shaped cutout in front of a lens changes the outline of each point of light. For stop motion, swap the masks between exposures to change the shapes in the shot.</p>
+
+  <p>2026-12-23</p>
+
+  </details>
+
+- <a id="case-town-trail-from-blueprints"></a><strong>Find the trail maps missed</strong> ·&nbsp;<a href="https://x.com/bartkotrys/status/2134423142626177410">@bartkotrys</a><br>Asked through an old Echo Dot to fill in a missing trail, AI found municipal blueprints and added it to a walkable model of the town.
+
+  <img src="https://pbs.twimg.com/amplify_video_thumb/2134422838056464384/img/80UgDr4aRuxLhPUc.jpg" alt="The pump room and square in the walkable model of Kudowa-Zdrój" width="608" height="342">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://kudowa-zdroj.kotrys.dev/?lang=en">Walk the town</a></p>
+
+  <p>Bartosz Kotrys walked around a browser model of his hometown and used a ten-year-old Echo Dot to tell his coding agent what was missing. The agent found the new exercise trail in the town&#x27;s procurement drawings.</p>
+
+  <p>Open Places, search Parkowa, then choose Health Trail on Góra Parkowa. The project&#x27;s source notes credit the municipal drawings and contractor photos for the trail signs and equipment. The creator supplied corrections from local knowledge.</p>
+
+  <p><a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">See the voice setup and map sources</a></p>
+
+  <p>2026-12-20</p>
+
+  </details>
+
+- <a id="case-rebuild-shredded-photo"></a><strong>Rebuild a shredded dog photo</strong> ·&nbsp;<a href="https://x.com/thijs/status/2132926162313920640">@thijs</a><br>A dog photo and three pages went through a cross-cut shredder. From an overhead scan, AI pieced them back together in a reported 20 minutes.
+
+  <img src="https://pbs.twimg.com/amplify_video_thumb/2132926060530675712/img/Q39clM3Jto9eb0jT.jpg" alt="A printed dog photo being fed into the shredder" width="608" height="342">
+
+  <details>
+  <summary>More details</summary>
+
+  <p>Thijs spread the paper fragments out by hand. The model received an overhead scan. The flying pieces in the clip are an edited visualization. The 20-minute run and complete recovery are the maker&#x27;s account.</p>
+
+  <p>The maker&#x27;s demo includes a dog photo and three sample documents. The independent tester&#x27;s agent checked its reading against a published source after assembling the image.</p>
+
+  <p>A real paper rerun missed text from a single photo. The tester posted a closer result after supplying additional close-ups. · <a href="https://x.com/hardiksd/status/2132934369367269654">@hardiksd</a> · <a href="https://x.com/hardiksd/status/2132939367463457262">See the close-up rerun</a></p>
+
+  <p>2026-12-16</p>
 
   </details>
 
