@@ -1,5 +1,77 @@
 [
   {
+    "id": "age-a-face-in-the-browser",
+    "interests": [
+      "experiments",
+      "behind-scenes"
+    ],
+    "resources": [
+      "live",
+      "source"
+    ],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@ediz_mercan",
+    "source_language": "en",
+    "url": "https://x.com/ediz_mercan/status/2137246287665782863",
+    "title": "Age a face from 8 to 90",
+    "preview": "AI wrote a browser renderer for a face you can age from 8 to 90. Pull its cheek or shine a flashlight on it and watch it react.",
+    "significance": "Ediz Ege Mercan published a WebGPU portrait that responds to touch and lighting in real time. He credits a coding model with writing the renderer and says it uses no photographs or 3D scans as input.",
+    "summary": "On desktop Chrome or Edge, let the first load finish. Try the flashlight, then move the age slider to see the same face change. The source includes the geometry, shading and interaction code.",
+    "result": {
+      "url": "https://lab.edizegemercan.com/play/nobody/?lang=en",
+      "label": "Try Nobody",
+      "image": "https://lab.edizegemercan.com/media/nobody/card.jpg",
+      "image_link": "https://lab.edizegemercan.com/posts/nobody/",
+      "alt": "Four renders of the same face at ages 8, 24, 58 and 90",
+      "image_size": [
+        1600,
+        840
+      ]
+    },
+    "followup": {
+      "url": "https://github.com/EddizEge/nobody",
+      "label": "Open the renderer source"
+    },
+    "source_date": "2026-12-28",
+    "added_on": "2026-12-28"
+  },
+  {
+    "id": "rig-a-game-horse-from-video",
+    "interests": [
+      "transformations",
+      "behind-scenes"
+    ],
+    "resources": [],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@swapp19902",
+    "source_language": "en",
+    "url": "https://x.com/swapp19902/status/2135177490557755787",
+    "title": "Rig a game horse from video",
+    "preview": "AI transferred video motion to a game horse. Its reins and stirrups broke, so the maker fitted a skeleton and rebuilt the reins.",
+    "significance": "The maker started each generated clip with a render of the horse and rider. ActionMeshV2 transferred the movement to the original 3D model. The author then fitted bones to that motion, pinned the hooves and rebuilt the reins.",
+    "summary": "Compare the source clip, the raw mesh and the finished game rig in the same pose. The maker reports turning seven clips into animations on an RTX 5080. The original post shows the resulting browser game.",
+    "result": {
+      "url": "https://x.com/swapp19902/status/2135177492541661595",
+      "label": "See the three-stage comparison",
+      "image": "https://pbs.twimg.com/media/HaGsaj6aAAE6ToO?format=jpg&name=orig",
+      "alt": "The source clip, broken raw mesh and finished game rig in the same rearing pose",
+      "image_size": [
+        1920,
+        800
+      ]
+    },
+    "followup": {
+      "url": "https://x.com/swapp19902/status/2135177494827499954",
+      "label": "Read the four production steps"
+    },
+    "source_date": "2026-12-22",
+    "added_on": "2026-12-28"
+  },
+  {
     "id": "reindeer-in-the-lens",
     "interests": [
       "mashups",

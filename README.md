@@ -12,6 +12,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
+<li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
+<li><a href="#case-rig-a-game-horse-from-video">Rig a game horse from video</a></li>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-reindeer-in-the-lens">Turn tree lights into reindeer</a></li>
 <li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
@@ -30,16 +32,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
-<li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
-<li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (10)</summary>
+<details><summary>Mind-bending experiments (11)</summary>
 <ul>
+<li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
@@ -51,8 +52,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (8)</summary>
+<details><summary>Creative transformations (9)</summary>
 <ul>
+<li><a href="#case-rig-a-game-horse-from-video">Rig a game horse from video</a></li>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -85,8 +87,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (6)</summary>
+<details><summary>Behind the scenes (8)</summary>
 <ul>
+<li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
+<li><a href="#case-rig-a-game-horse-from-video">Rig a game horse from video</a></li>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
@@ -107,8 +111,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (6)</summary>
+<details><summary>Live demos (7)</summary>
 <ul>
+<li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -125,8 +130,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (5)</summary>
+<details><summary>Open source (6)</summary>
 <ul>
+<li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
@@ -169,6 +175,46 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
+
+- <a id="case-age-a-face-in-the-browser"></a><strong>Age a face from 8 to 90</strong> ·&nbsp;<a href="https://x.com/ediz_mercan/status/2137246287665782863">@ediz_mercan</a><br>AI wrote a browser renderer for a face you can age from 8 to 90. Pull its cheek or shine a flashlight on it and watch it react.
+
+  <img src="https://lab.edizegemercan.com/media/nobody/card.jpg" alt="Four renders of the same face at ages 8, 24, 58 and 90" width="608" height="319">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://lab.edizegemercan.com/play/nobody/?lang=en">Try Nobody</a></p>
+
+  <p>Ediz Ege Mercan published a WebGPU portrait that responds to touch and lighting in real time. He credits a coding model with writing the renderer and says it uses no photographs or 3D scans as input.</p>
+
+  <p>On desktop Chrome or Edge, let the first load finish. Try the flashlight, then move the age slider to see the same face change. The source includes the geometry, shading and interaction code.</p>
+
+  <p><a href="https://github.com/EddizEge/nobody">Open the renderer source</a></p>
+
+  <p><a href="https://lab.edizegemercan.com/posts/nobody/">See the source of this image</a></p>
+
+  <p>2026-12-28</p>
+
+  </details>
+
+- <a id="case-rig-a-game-horse-from-video"></a><strong>Rig a game horse from video</strong> ·&nbsp;<a href="https://x.com/swapp19902/status/2135177490557755787">@swapp19902</a><br>AI transferred video motion to a game horse. Its reins and stirrups broke, so the maker fitted a skeleton and rebuilt the reins.
+
+  <img src="https://pbs.twimg.com/media/HaGsaj6aAAE6ToO?format=jpg&amp;name=orig" alt="The source clip, broken raw mesh and finished game rig in the same rearing pose" width="608" height="253">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://x.com/swapp19902/status/2135177492541661595">See the three-stage comparison</a></p>
+
+  <p>The maker started each generated clip with a render of the horse and rider. ActionMeshV2 transferred the movement to the original 3D model. The author then fitted bones to that motion, pinned the hooves and rebuilt the reins.</p>
+
+  <p>Compare the source clip, the raw mesh and the finished game rig in the same pose. The maker reports turning seven clips into animations on an RTX 5080. The original post shows the resulting browser game.</p>
+
+  <p><a href="https://x.com/swapp19902/status/2135177494827499954">Read the four production steps</a></p>
+
+  <p>2026-12-22</p>
+
+  </details>
 
 - <a id="case-blender-rig-grips-the-ledge"></a><strong>Make a rig grip the ledge</strong> ·&nbsp;<a href="https://x.com/gokayfem/status/2136586477966410168">@gokayfem</a><br>A Blender agent rigged an orc to grip ledges and plant its feet. Open the scene to inspect the landings and the joints that still clip.
 
