@@ -13,7 +13,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
-<li><a href="#case-rig-a-game-horse-from-video">Rig a game horse from video</a></li>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-reindeer-in-the-lens">Turn tree lights into reindeer</a></li>
 <li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
@@ -32,6 +31,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
+<li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 </ul></details>
 
 <table>
@@ -52,9 +52,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (9)</summary>
+<details><summary>Creative transformations (8)</summary>
 <ul>
-<li><a href="#case-rig-a-game-horse-from-video">Rig a game horse from video</a></li>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -87,10 +86,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (8)</summary>
+<details><summary>Behind the scenes (7)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
-<li><a href="#case-rig-a-game-horse-from-video">Rig a game horse from video</a></li>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
@@ -194,25 +192,6 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p><a href="https://lab.edizegemercan.com/posts/nobody/">See the source of this image</a></p>
 
   <p>2026-12-28</p>
-
-  </details>
-
-- <a id="case-rig-a-game-horse-from-video"></a><strong>Rig a game horse from video</strong> ·&nbsp;<a href="https://x.com/swapp19902/status/2135177490557755787">@swapp19902</a><br>AI transferred video motion to a game horse. Its reins and stirrups broke, so the maker fitted a skeleton and rebuilt the reins.
-
-  <img src="https://pbs.twimg.com/media/HaGsaj6aAAE6ToO?format=jpg&amp;name=orig" alt="The source clip, broken raw mesh and finished game rig in the same rearing pose" width="608" height="253">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://x.com/swapp19902/status/2135177492541661595">See the three-stage comparison</a></p>
-
-  <p>The maker started each generated clip with a render of the horse and rider. ActionMeshV2 transferred the movement to the original 3D model. The author then fitted bones to that motion, pinned the hooves and rebuilt the reins.</p>
-
-  <p>Compare the source clip, the raw mesh and the finished game rig in the same pose. The maker reports turning seven clips into animations on an RTX 5080. The original post shows the resulting browser game.</p>
-
-  <p><a href="https://x.com/swapp19902/status/2135177494827499954">Read the four production steps</a></p>
-
-  <p>2026-12-22</p>
 
   </details>
 
