@@ -1,5 +1,42 @@
 [
   {
+    "id": "browser-game-lights-drum-pads",
+    "interests": [
+      "mashups",
+      "real-world"
+    ],
+    "resources": [
+      "live"
+    ],
+    "group": "make",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@Pulsar_K_AI",
+    "source_language": "en",
+    "url": "https://x.com/Pulsar_K_AI/status/2137196480096326090",
+    "title": "Make a game light up drum pads",
+    "preview": "AI built a 3D rhythm game that takes hits from a USB drum pad and sends MIDI back to flash the real LEDs. The timing stays in the browser.",
+    "significance": "Pulsar-K used Google Antigravity Apps to build and deploy the game. In the hardware demo, a Maschine+ controls the on-screen slashes, and the browser sends MIDI messages back to illuminate the physical pads.",
+    "summary": "The write-up shows how to map four pad columns to game lanes and send a 65 ms light pulse. The game runs in the browser, so the controller loop stays local. You can open the 16-step editor without hardware.",
+    "result": {
+      "url": "https://neon-katana-3d.cloud.run/",
+      "label": "Try the game",
+      "image": "https://raw.githubusercontent.com/npulsar-droid/qiita-advent-media-2026/main/neon_katana_3d/03_katana_maschine_live.gif",
+      "image_link": "https://dev.to/pulsar-k/wiring-physical-maschine-drum-pads-to-a-3d-cloud-run-rhythm-game-over-bidirectional-web-midi-4321",
+      "alt": "A picture-in-picture hardware test with 3D game lanes above lighted Maschine+ drum pads",
+      "image_size": [
+        640,
+        324
+      ]
+    },
+    "followup": {
+      "url": "https://x.com/Pulsar_K_AI/status/2137536528717168841",
+      "label": "See the MIDI walkthrough"
+    },
+    "source_date": "2026-12-27",
+    "added_on": "2026-12-29"
+  },
+  {
     "id": "age-a-face-in-the-browser",
     "interests": [
       "experiments",

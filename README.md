@@ -12,6 +12,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
+<li><a href="#case-browser-game-lights-drum-pads">Make a game light up drum pads</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -31,7 +32,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
-<li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
 
 <table>
@@ -57,13 +57,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (2)</summary>
+<details><summary>Unexpected mashups (3)</summary>
 <ul>
+<li><a href="#case-browser-game-lights-drum-pads">Make a game light up drum pads</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (4)</summary>
+<details><summary>AI in the real world (5)</summary>
 <ul>
+<li><a href="#case-browser-game-lights-drum-pads">Make a game light up drum pads</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
@@ -94,8 +96,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (5)</summary>
+<details><summary>Live demos (6)</summary>
 <ul>
+<li><a href="#case-browser-game-lights-drum-pads">Make a game light up drum pads</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
@@ -145,6 +148,27 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
+
+- <a id="case-browser-game-lights-drum-pads"></a><strong>Make a game light up drum pads</strong> ·&nbsp;<a href="https://x.com/Pulsar_K_AI/status/2137196480096326090">@Pulsar_K_AI</a><br>AI built a 3D rhythm game that takes hits from a USB drum pad and sends MIDI back to flash the real LEDs. The timing stays in the browser.
+
+  <img src="https://raw.githubusercontent.com/npulsar-droid/qiita-advent-media-2026/main/neon_katana_3d/03_katana_maschine_live.gif" alt="A picture-in-picture hardware test with 3D game lanes above lighted Maschine+ drum pads" width="608" height="308">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://neon-katana-3d.cloud.run/">Try the game</a></p>
+
+  <p>Pulsar-K used Google Antigravity Apps to build and deploy the game. In the hardware demo, a Maschine+ controls the on-screen slashes, and the browser sends MIDI messages back to illuminate the physical pads.</p>
+
+  <p>The write-up shows how to map four pad columns to game lanes and send a 65 ms light pulse. The game runs in the browser, so the controller loop stays local. You can open the 16-step editor without hardware.</p>
+
+  <p><a href="https://x.com/Pulsar_K_AI/status/2137536528717168841">See the MIDI walkthrough</a></p>
+
+  <p><a href="https://dev.to/pulsar-k/wiring-physical-maschine-drum-pads-to-a-3d-cloud-run-rhythm-game-over-bidirectional-web-midi-4321">See the source of this image</a></p>
+
+  <p>2026-12-27</p>
+
+  </details>
 
 - <a id="case-age-a-face-in-the-browser"></a><strong>Age a face from 8 to 90</strong> ·&nbsp;<a href="https://x.com/ediz_mercan/status/2137246287665782863">@ediz_mercan</a><br>AI wrote a browser renderer for a face you can age from 8 to 90. Pull its cheek or shine a flashlight on it and watch it react.
 
