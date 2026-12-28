@@ -77,48 +77,6 @@
     "added_on": "2026-12-27"
   },
   {
-    "id": "cow-wind-tunnel",
-    "interests": [
-      "experiments",
-      "transformations"
-    ],
-    "resources": [
-      "live"
-    ],
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@gokayfem",
-    "source_language": "en",
-    "url": "https://x.com/gokayfem/status/2136043978588057937",
-    "title": "A wind tunnel for a cow",
-    "preview": "AI turned a cow wind-tunnel clip into a shader simulation. Jump to the moment its hooves slip or its front load drops to zero.",
-    "significance": "Gökay used GPT-6.3 Astra and his Shader Skills library to turn a reference clip into a rendered simulation with synchronized drag and hoof-load readings. Jump to Slip at 6.67 s or Lift at 7.44 s to compare the two stages.",
-    "summary": "The inspector plays a render with per-frame data. The code uses tuned assumptions for drag and contact forces. Reuse the setup by pairing a reference clip with an explicit model and an inspector for key transitions.",
-    "result": {
-      "url": "https://gokayfem.github.io/holstein-flow/Inspect.html",
-      "label": "Inspect slip and lift",
-      "video": "https://raw.githubusercontent.com/gokayfem/holstein-flow/main/Holstein-Flow.mp4",
-      "video_seconds": 11,
-      "github_video": "https://github.com/user-attachments/assets/3ef83e5d-66e9-40a1-818e-44818fb42bd4"
-    },
-    "followup": {
-      "url": "https://github.com/gokayfem/holstein-flow",
-      "label": "See the shaders and assumptions"
-    },
-    "reuse": [
-      {
-        "author": "@IronSteveZhou",
-        "url": "https://x.com/IronSteveZhou/status/2135986880110055849",
-        "summary": "A parallel remake of the same clip used one Python script and a 2D vorticity solver.",
-        "result_url": "https://github.com/YangZhou08/randomcowsim",
-        "result_label": "See the Python version"
-      }
-    ],
-    "source_date": "2026-12-24",
-    "added_on": "2026-12-25"
-  },
-  {
     "id": "editable-scarf-shot",
     "interests": [
       "behind-scenes",

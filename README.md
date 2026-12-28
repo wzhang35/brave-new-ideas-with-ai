@@ -14,7 +14,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
-<li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
@@ -32,17 +31,17 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
+<li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (11)</summary>
+<details><summary>Mind-bending experiments (10)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
-<li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
@@ -52,9 +51,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (7)</summary>
+<details><summary>Creative transformations (6)</summary>
 <ul>
-<li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
@@ -103,10 +101,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (6)</summary>
+<details><summary>Live demos (5)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
-<li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
@@ -128,19 +125,17 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 </ul></details>
-<details><summary>Remixed by others (7)</summary>
+<details><summary>Remixed by others (6)</summary>
 <ul>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
-<li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (16)</summary>
+<details><summary>Inline videos (15)</summary>
 <ul>
-<li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
@@ -199,27 +194,6 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p>A real paper rerun missed text from a single photo. The tester posted a closer result after supplying additional close-ups. · <a href="https://x.com/hardiksd/status/2132934369367269654">@hardiksd</a> · <a href="https://x.com/hardiksd/status/2132939367463457262">See the close-up rerun</a></p>
 
   <p>2026-12-16</p>
-
-  </details>
-
-- <a id="case-cow-wind-tunnel"></a><strong>A wind tunnel for a cow</strong> ·&nbsp;<a href="https://x.com/gokayfem/status/2136043978588057937">@gokayfem</a><br>AI turned a cow wind-tunnel clip into a shader simulation. Jump to the moment its hooves slip or its front load drops to zero.
-
-  <div><a id="media-cow-wind-tunnel"><div><video src="https://github.com/user-attachments/assets/3ef83e5d-66e9-40a1-818e-44818fb42bd4" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://gokayfem.github.io/holstein-flow/Inspect.html">Inspect slip and lift</a></p>
-
-  <p>Gökay used GPT-6.3 Astra and his Shader Skills library to turn a reference clip into a rendered simulation with synchronized drag and hoof-load readings. Jump to Slip at 6.67 s or Lift at 7.44 s to compare the two stages.</p>
-
-  <p>The inspector plays a render with per-frame data. The code uses tuned assumptions for drag and contact forces. Reuse the setup by pairing a reference clip with an explicit model and an inspector for key transitions.</p>
-
-  <p><a href="https://github.com/gokayfem/holstein-flow">See the shaders and assumptions</a></p>
-
-  <p>A parallel remake of the same clip used one Python script and a 2D vorticity solver. · <a href="https://x.com/IronSteveZhou/status/2135986880110055849">@IronSteveZhou</a> · <a href="https://github.com/YangZhou08/randomcowsim">See the Python version</a></p>
-
-  <p>2026-12-24 · <a href="https://raw.githubusercontent.com/gokayfem/holstein-flow/main/Holstein-Flow.mp4">Original video</a></p>
 
   </details>
 
