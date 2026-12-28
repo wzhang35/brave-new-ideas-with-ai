@@ -77,43 +77,6 @@
     "added_on": "2026-12-27"
   },
   {
-    "id": "town-trail-from-blueprints",
-    "interests": [
-      "discovery",
-      "mashups"
-    ],
-    "resources": [
-      "live"
-    ],
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@bartkotrys",
-    "source_language": "en",
-    "url": "https://x.com/bartkotrys/status/2134423142626177410",
-    "title": "Find the trail maps missed",
-    "preview": "Asked through an old Echo Dot to fill in a missing trail, AI found municipal blueprints and added it to a walkable model of the town.",
-    "significance": "Bartosz Kotrys walked around a browser model of his hometown and used a ten-year-old Echo Dot to tell his coding agent what was missing. The agent found the new exercise trail in the town's procurement drawings.",
-    "summary": "Open Places, search Parkowa, then choose Health Trail on Góra Parkowa. The project's source notes credit the municipal drawings and contractor photos for the trail signs and equipment. The creator supplied corrections from local knowledge.",
-    "result": {
-      "url": "https://kudowa-zdroj.kotrys.dev/?lang=en",
-      "label": "Walk the town",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2134422838056464384/img/80UgDr4aRuxLhPUc.jpg",
-      "image_link": "https://x.com/bartkotrys/status/2134423142626177410",
-      "alt": "The pump room and square in the walkable model of Kudowa-Zdrój",
-      "image_size": [
-        1200,
-        675
-      ]
-    },
-    "followup": {
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "label": "See the voice setup and map sources"
-    },
-    "source_date": "2026-12-20",
-    "added_on": "2026-12-27"
-  },
-  {
     "id": "cow-wind-tunnel",
     "interests": [
       "experiments",

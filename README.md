@@ -13,7 +13,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
-<li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -32,6 +31,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
+<li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 </ul></details>
 
 <table>
@@ -62,9 +62,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (3)</summary>
+<details><summary>Unexpected mashups (2)</summary>
 <ul>
-<li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
@@ -92,9 +91,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 </ul></details>
-<details><summary>Discovery &amp; exploration (3)</summary>
+<details><summary>Discovery &amp; exploration (2)</summary>
 <ul>
-<li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 </ul></details>
@@ -105,10 +103,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (7)</summary>
+<details><summary>Live demos (6)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
-<li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
@@ -185,25 +182,6 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p><a href="https://lab.edizegemercan.com/posts/nobody/">See the source of this image</a></p>
 
   <p>2026-12-28</p>
-
-  </details>
-
-- <a id="case-town-trail-from-blueprints"></a><strong>Find the trail maps missed</strong> ·&nbsp;<a href="https://x.com/bartkotrys/status/2134423142626177410">@bartkotrys</a><br>Asked through an old Echo Dot to fill in a missing trail, AI found municipal blueprints and added it to a walkable model of the town.
-
-  <img src="https://pbs.twimg.com/amplify_video_thumb/2134422838056464384/img/80UgDr4aRuxLhPUc.jpg" alt="The pump room and square in the walkable model of Kudowa-Zdrój" width="608" height="342">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://kudowa-zdroj.kotrys.dev/?lang=en">Walk the town</a></p>
-
-  <p>Bartosz Kotrys walked around a browser model of his hometown and used a ten-year-old Echo Dot to tell his coding agent what was missing. The agent found the new exercise trail in the town&#x27;s procurement drawings.</p>
-
-  <p>Open Places, search Parkowa, then choose Health Trail on Góra Parkowa. The project&#x27;s source notes credit the municipal drawings and contractor photos for the trail signs and equipment. The creator supplied corrections from local knowledge.</p>
-
-  <p><a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">See the voice setup and map sources</a></p>
-
-  <p>2026-12-20</p>
 
   </details>
 
