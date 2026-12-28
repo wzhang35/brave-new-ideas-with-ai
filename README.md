@@ -13,7 +13,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
-<li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
@@ -32,6 +31,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
+<li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 </ul></details>
 
 <table>
@@ -52,9 +52,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (8)</summary>
+<details><summary>Creative transformations (7)</summary>
 <ul>
-<li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
@@ -84,10 +83,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (7)</summary>
+<details><summary>Behind the scenes (6)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
-<li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
@@ -117,19 +115,17 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Prompts &amp; excerpts (6)</summary>
+<details><summary>Prompts &amp; excerpts (5)</summary>
 <ul>
-<li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (6)</summary>
+<details><summary>Open source (5)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
-<li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
@@ -145,9 +141,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (17)</summary>
+<details><summary>Inline videos (16)</summary>
 <ul>
-<li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
 <li><a href="#case-football-corner-3d-replay">Replay a corner in 3D</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
@@ -190,25 +185,6 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p><a href="https://lab.edizegemercan.com/posts/nobody/">See the source of this image</a></p>
 
   <p>2026-12-28</p>
-
-  </details>
-
-- <a id="case-blender-rig-grips-the-ledge"></a><strong>Make a rig grip the ledge</strong> ·&nbsp;<a href="https://x.com/gokayfem/status/2136586477966410168">@gokayfem</a><br>A Blender agent rigged an orc to grip ledges and plant its feet. Open the scene to inspect the landings and the joints that still clip.
-
-  <div><a id="media-blender-rig-grips-the-ledge"><div><video src="https://github.com/user-attachments/assets/72931148-ad74-42eb-838d-7842d9bd524e" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://github.com/gokayfem/conceptual-smooth-rigging#try-the-orc-example">Open the Blender scene and source</a></p>
-
-  <p>Gökay&#x27;s Blender workflow gives an agent the character and the scenery together, then has it check contact and joint deformation through the action. The orc run shows ledge contact, a planted landing, and before-and-after joint repairs.</p>
-
-  <p>Open Warrior.blend in Blender 5.2.2. Orbit at frames 1241 and 2241 to inspect thigh shape and the hip crease. The fixes were fitted to the orc&#x27;s performance, and the example still shows some armor and underarm intersections.</p>
-
-  <p><a href="https://github.com/gokayfem/conceptual-smooth-rigging/blob/main/prompts/character-environment.md">Try the scene-contact prompt</a></p>
-
-  <p>2026-12-26 · <a href="https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior.mp4">Original video</a></p>
 
   </details>
 

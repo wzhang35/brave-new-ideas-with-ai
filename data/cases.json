@@ -114,40 +114,6 @@
     "added_on": "2026-12-27"
   },
   {
-    "id": "blender-rig-grips-the-ledge",
-    "interests": [
-      "behind-scenes",
-      "transformations"
-    ],
-    "resources": [
-      "source",
-      "prompt"
-    ],
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@gokayfem",
-    "source_language": "en",
-    "url": "https://x.com/gokayfem/status/2136586477966410168",
-    "title": "Make a rig grip the ledge",
-    "preview": "A Blender agent rigged an orc to grip ledges and plant its feet. Open the scene to inspect the landings and the joints that still clip.",
-    "significance": "Gökay's Blender workflow gives an agent the character and the scenery together, then has it check contact and joint deformation through the action. The orc run shows ledge contact, a planted landing, and before-and-after joint repairs.",
-    "summary": "Open Warrior.blend in Blender 5.2.2. Orbit at frames 1241 and 2241 to inspect thigh shape and the hip crease. The fixes were fitted to the orc's performance, and the example still shows some armor and underarm intersections.",
-    "result": {
-      "url": "https://github.com/gokayfem/conceptual-smooth-rigging#try-the-orc-example",
-      "label": "Open the Blender scene and source",
-      "video": "https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior.mp4",
-      "video_seconds": 222,
-      "github_video": "https://github.com/user-attachments/assets/72931148-ad74-42eb-838d-7842d9bd524e"
-    },
-    "followup": {
-      "url": "https://github.com/gokayfem/conceptual-smooth-rigging/blob/main/prompts/character-environment.md",
-      "label": "Try the scene-contact prompt"
-    },
-    "source_date": "2026-12-26",
-    "added_on": "2026-12-27"
-  },
-  {
     "id": "cow-wind-tunnel",
     "interests": [
       "experiments",
