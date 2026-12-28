@@ -118,39 +118,6 @@
     "added_on": "2026-12-25"
   },
   {
-    "id": "kiln-chat-to-3d-print",
-    "interests": [
-      "real-world",
-      "behind-scenes"
-    ],
-    "resources": [
-      "source"
-    ],
-    "group": "make",
-    "task": "build",
-    "evidence": "artifact",
-    "author": "@Kiln3d",
-    "source_language": "en",
-    "url": "https://x.com/Kiln3d/status/2135828411369349309",
-    "title": "3D print from a chat",
-    "preview": "A two-piece toy goes from a Claude sketch to a real print. The maker approves the job in chat and watches the printer camera there.",
-    "significance": "Kiln’s demo starts with a toy plug and socket drawn in Claude 3D Builds. Kiln asks for confirmation before sending the print to a P3C. The same chat shows the camera and print progress.",
-    "summary": "The developer shows the two finished pieces fitting together. To use a personal printer, Kiln’s setup guide calls for a local installation on a computer near the printer.",
-    "result": {
-      "url": "https://github.com/codeofaxel/Kiln",
-      "label": "Browse the source",
-      "video": "https://video.twimg.com/amplify_video/2135826448414130176/vid/avc1/1280x720/zIoU-bAOaTQz_pYq.mp4?tag=29",
-      "video_seconds": 33,
-      "github_video": "https://github.com/user-attachments/assets/3ca6fa54-4ec3-4136-95ef-f5be7b1b201f"
-    },
-    "followup": {
-      "url": "https://www.kiln3d.com/install",
-      "label": "See the printer setup"
-    },
-    "source_date": "2026-12-24",
-    "added_on": "2026-12-24"
-  },
-  {
     "id": "gravity-grip-phone-stand",
     "interests": [
       "real-world",
