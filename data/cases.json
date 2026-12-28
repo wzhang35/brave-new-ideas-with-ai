@@ -38,36 +38,6 @@
     "added_on": "2026-12-28"
   },
   {
-    "id": "reindeer-in-the-lens",
-    "interests": [
-      "mashups",
-      "real-world"
-    ],
-    "resources": [],
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@gcduncombe",
-    "source_language": "en",
-    "url": "https://x.com/gcduncombe/status/2135750525974966272",
-    "title": "Turn tree lights into reindeer",
-    "preview": "AI designed a lens mount and laser-cut masks. Slip a mask in front of the camera and actual Christmas tree lights turn into reindeer.",
-    "significance": "Gabi C. Duncombe used Claude 3D Builds to make a custom 3D-printed lens attachment and files for a laser cutter. The camera footage shows the mask sliding in and the effect it produces on the out-of-focus lights.",
-    "summary": "A shaped cutout in front of a lens changes the outline of each point of light. For stop motion, swap the masks between exposures to change the shapes in the shot.",
-    "result": {
-      "url": "https://x.com/gcduncombe/status/2135750525974966272",
-      "label": "Watch the stop motion and setup",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135562484173942784/img/GKF2cLejAEbnVaMT.jpg",
-      "alt": "Red, green and yellow reindeer formed by out-of-focus Christmas tree lights",
-      "image_size": [
-        961,
-        1200
-      ]
-    },
-    "source_date": "2026-12-23",
-    "added_on": "2026-12-27"
-  },
-  {
     "id": "rebuild-shredded-photo",
     "interests": [
       "experiments",

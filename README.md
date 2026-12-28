@@ -14,7 +14,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-blender-rig-grips-the-ledge">Make a rig grip the ledge</a></li>
-<li><a href="#case-reindeer-in-the-lens">Turn tree lights into reindeer</a></li>
 <li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-cow-wind-tunnel">A wind tunnel for a cow</a></li>
@@ -32,6 +31,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
+<li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 </ul></details>
 
 <table>
@@ -63,16 +63,14 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (4)</summary>
+<details><summary>Unexpected mashups (3)</summary>
 <ul>
-<li><a href="#case-reindeer-in-the-lens">Turn tree lights into reindeer</a></li>
 <li><a href="#case-town-trail-from-blueprints">Find the trail maps missed</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (7)</summary>
+<details><summary>AI in the real world (6)</summary>
 <ul>
-<li><a href="#case-reindeer-in-the-lens">Turn tree lights into reindeer</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-kiln-chat-to-3d-print">3D print from a chat</a></li>
 <li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
@@ -211,21 +209,6 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p><a href="https://github.com/gokayfem/conceptual-smooth-rigging/blob/main/prompts/character-environment.md">Try the scene-contact prompt</a></p>
 
   <p>2026-12-26 · <a href="https://github.com/gokayfem/conceptual-smooth-rigging/releases/download/v0.1.0/Warrior.mp4">Original video</a></p>
-
-  </details>
-
-- <a id="case-reindeer-in-the-lens"></a><strong>Turn tree lights into reindeer</strong> ·&nbsp;<a href="https://x.com/gcduncombe/status/2135750525974966272">@gcduncombe</a><br>AI designed a lens mount and laser-cut masks. Slip a mask in front of the camera and actual Christmas tree lights turn into reindeer.
-
-  <img src="https://pbs.twimg.com/amplify_video_thumb/2135562484173942784/img/GKF2cLejAEbnVaMT.jpg" alt="Red, green and yellow reindeer formed by out-of-focus Christmas tree lights" width="288" height="360">
-
-  <details>
-  <summary>More details</summary>
-
-  <p>Gabi C. Duncombe used Claude 3D Builds to make a custom 3D-printed lens attachment and files for a laser cutter. The camera footage shows the mask sliding in and the effect it produces on the out-of-focus lights.</p>
-
-  <p>A shaped cutout in front of a lens changes the outline of each point of light. For stop motion, swap the masks between exposures to change the shapes in the shot.</p>
-
-  <p>2026-12-23</p>
 
   </details>
 
