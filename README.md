@@ -26,12 +26,12 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
-<li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
+<li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
 
 <table>
@@ -83,9 +83,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 </ul></details>
-<details><summary>Discovery &amp; exploration (2)</summary>
+<details><summary>Discovery &amp; exploration (1)</summary>
 <ul>
-<li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 </ul></details>
 <details><summary>AI vs. AI (2)</summary>
@@ -111,12 +110,11 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (4)</summary>
+<details><summary>Open source (3)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
-<li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 </ul></details>
 <details><summary>Remixed by others (6)</summary>
 <ul>
@@ -127,7 +125,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (12)</summary>
+<details><summary>Inline videos (11)</summary>
 <ul>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -136,7 +134,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-hidden-pen-motion">Can AI read hidden handwriting?</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
-<li><a href="#case-lidar-earthworks">Search for ancient sites under trees</a></li>
 <li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
@@ -433,23 +430,6 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p>A second mapmaker took the idea to Vancouver. · <a href="https://x.com/tokifyi/status/2127953577507529040">@tokifyi</a> · <a href="https://x.com/tokifyi/status/2127953239836626977">See Vancouver</a></p>
 
   <p>2026-11-29</p>
-
-  </details>
-
-- <a id="case-lidar-earthworks"></a><strong>Search for ancient sites under trees</strong> ·&nbsp;<a href="https://x.com/chrissotraidis/status/2125907797653209488">@chrissotraidis</a><br>AI scans laser-mapped terrain for old mounds and ditches beneath trees. In a blind test, it spotted 67 of 105 known features.
-
-  <div><a id="media-lidar-earthworks"><div><video src="https://github.com/user-attachments/assets/1110db84-0108-40f1-b852-366b1b48c645" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://github.com/chrissotraidis/dighouse#benchmarks">See the blind tests</a></p>
-
-  <p>Dighouse gives an agent cross-sections and public records to check its LiDAR finds. In the author’s blind test, it recovered 67 of 105 known features, often missing small, low mounds.</p>
-
-  <p>The agent scans bare-earth terrain, cuts across a candidate feature and checks maps and records. A person decides what the evidence supports. The author reports blind tests on 13 known sites and no confirmed new site.</p>
-
-  <p>2026-11-26 · <a href="https://video.twimg.com/amplify_video/2125907186266365952/vid/avc1/1280x720/HP9rbCGSWCgDwP6s.mp4?tag=29">Original video</a></p>
 
   </details>
 
