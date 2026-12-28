@@ -15,7 +15,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
-<li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-pelican-playtest">25 AI playtesters in one game</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -32,17 +31,17 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
+<li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (9)</summary>
+<details><summary>Mind-bending experiments (8)</summary>
 <ul>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
-<li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
@@ -63,10 +62,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (5)</summary>
+<details><summary>AI in the real world (4)</summary>
 <ul>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
-<li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
@@ -129,9 +127,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (13)</summary>
+<details><summary>Inline videos (12)</summary>
 <ul>
-<li><a href="#case-gravity-grip-phone-stand">A stand that grips by gravity</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
@@ -210,23 +207,6 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p>Caparas, an OpenAI ambassador, repeated the task with GPT-6.3 Astra and Blender, then recolored the scarf by hand. The .blend file, scripts and prompt are available in the write-up. · <a href="https://news.sulat.com/2026/12/24/gpt-ada-animation/#test">JP Caparas</a></p>
 
   <p>2026-12-24</p>
-
-  </details>
-
-- <a id="case-gravity-grip-phone-stand"></a><strong>A stand that grips by gravity</strong> ·&nbsp;<a href="https://x.com/vm3jp6u04/status/2135301338250743840">@vm3jp6u04</a><br>AI designed six screw-free parts from one prompt. Rest a phone on the printed stand and its weight closes the arms.
-
-  <div><a id="media-gravity-grip-phone-stand"><div><video src="https://github.com/user-attachments/assets/ae4cb66e-5cb8-4d4c-a1c7-1b195f4acd37" controls></video></div></a></div>
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://x.com/vm3jp6u04/status/2135219993134694672">Watch the design preview</a></p>
-
-  <p>A request for a screw-free phone stand yielded a printable linkage. The phone pushes down on a cradle, which draws the side arms inward. Lifting the phone releases them.</p>
-
-  <p>The maker says Claude 3D Builds exported six parts as a 3MF in about 17 minutes without manual edits. They printed the parts in PLA on a Bambu Lab H2S. The 17-second video shows the assembled stand gripping and releasing one phone.</p>
-
-  <p>2026-12-22 · <a href="https://video.twimg.com/amplify_video/2135301004002496512/vid/avc1/1080x1920/ZeYwxickT6TTYodK.mp4?tag=29">Original video</a></p>
 
   </details>
 
