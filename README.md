@@ -12,7 +12,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
-<li><a href="#case-browser-game-lights-drum-pads">Make a game light up drum pads</a></li>
+<li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -38,8 +38,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (8)</summary>
+<details><summary>Mind-bending experiments (9)</summary>
 <ul>
+<li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
@@ -57,15 +58,13 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (3)</summary>
+<details><summary>Unexpected mashups (2)</summary>
 <ul>
-<li><a href="#case-browser-game-lights-drum-pads">Make a game light up drum pads</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (5)</summary>
+<details><summary>AI in the real world (4)</summary>
 <ul>
-<li><a href="#case-browser-game-lights-drum-pads">Make a game light up drum pads</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
@@ -77,8 +76,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (5)</summary>
+<details><summary>Behind the scenes (6)</summary>
 <ul>
+<li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
@@ -96,25 +96,26 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (6)</summary>
+<details><summary>Live demos (5)</summary>
 <ul>
-<li><a href="#case-browser-game-lights-drum-pads">Make a game light up drum pads</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Prompts &amp; excerpts (5)</summary>
+<details><summary>Prompts &amp; excerpts (6)</summary>
 <ul>
+<li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (3)</summary>
+<details><summary>Open source (4)</summary>
 <ul>
+<li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
@@ -128,8 +129,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>Inline videos (11)</summary>
+<details><summary>Inline videos (12)</summary>
 <ul>
+<li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
@@ -149,24 +151,22 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 ## All cases
 
-- <a id="case-browser-game-lights-drum-pads"></a><strong>Make a game light up drum pads</strong> ·&nbsp;<a href="https://x.com/Pulsar_K_AI/status/2137196480096326090">@Pulsar_K_AI</a><br>AI built a 3D rhythm game that takes hits from a USB drum pad and sends MIDI back to flash the real LEDs. The timing stays in the browser.
+- <a id="case-light-at-four-metres-per-second"></a><strong>When light moves at 4 m/s</strong> ·&nbsp;<a href="https://x.com/ZryMiller/status/2137226541935587668">@ZryMiller</a><br>AI turned a 4 m/s light rule into a Blender film. A hand moves before its shadow, and a face arrives late in its own reflection.
 
-  <img src="https://raw.githubusercontent.com/npulsar-droid/qiita-advent-media-2026/main/neon_katana_3d/03_katana_maschine_live.gif" alt="A picture-in-picture hardware test with 3D game lanes above lighted Maschine+ drum pads" width="608" height="308">
+  <div><a id="media-light-at-four-metres-per-second"><div><video src="https://github.com/user-attachments/assets/20e1e058-c07b-4188-a950-102632d1d62a" controls></video></div></a></div>
 
   <details>
   <summary>More details</summary>
 
-  <p><a href="https://neon-katana-3d.cloud.run/">Try the game</a></p>
+  <p><a href="https://github.com/millZach/agent-demos/tree/main/prompts/slow-light/generations/claude-opus-5-6-claude-code">Source and production notes</a></p>
 
-  <p>Pulsar-K used Google Antigravity Apps to build and deploy the game. In the hardware demo, a Maschine+ controls the on-screen slashes, and the browser sends MIDI messages back to illuminate the physical pads.</p>
+  <p>Zach used a coding agent to turn a fictional lighting rule into a 25-second first-person Blender shot. The scene shows the figure, its shadow and its reflection at different moments. The artist took creative liberties with relativity, including leaving out Doppler color shifts.</p>
 
-  <p>The write-up shows how to map four pad columns to game lanes and send a 65 ms light pulse. The game runs in the browser, so the controller loop stays local. You can open the 16-step editor without hardware.</p>
+  <p>The production notes explain how separate animation states drive delayed shadows and reflections. The prompt and Python scripts are public. Rerendering the full scene requires additional assets.</p>
 
-  <p><a href="https://x.com/Pulsar_K_AI/status/2137536528717168841">See the MIDI walkthrough</a></p>
+  <p><a href="https://github.com/millZach/agent-demos/blob/main/prompts/slow-light/prompt.md">Original prompt</a></p>
 
-  <p><a href="https://dev.to/pulsar-k/wiring-physical-maschine-drum-pads-to-a-3d-cloud-run-rhythm-game-over-bidirectional-web-midi-4321">See the source of this image</a></p>
-
-  <p>2026-12-27</p>
+  <p>2026-12-28 · <a href="https://millzach.github.io/agent-demos/slow-light.mp4">Original video</a></p>
 
   </details>
 
