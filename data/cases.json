@@ -1,5 +1,113 @@
 [
   {
+    "id": "animate-one-pixel-sprite",
+    "interests": [
+      "transformations",
+      "behind-scenes"
+    ],
+    "resources": [
+      "live",
+      "prompt",
+      "source"
+    ],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@0x0funky",
+    "source_language": "en",
+    "url": "https://x.com/0x0funky/status/2138004500191559997",
+    "title": "Make a pixel sprite breathe",
+    "preview": "Give a coding agent one finished sprite and a motion brief. It makes a breathing loop with planted feet and a scarf that moves on its own.",
+    "significance": "In Agent Sprite Forge 1.2, the agent defines what can move and which points stay anchored. The tool renders the frames and checks for drift. Hair, scarf and blinks can run on separate timing.",
+    "summary": "The author reports 46 idle-animation trials for Hundred Bones. Press Enter to start the Lantern Colossus fight. The release notes include the test prompt and examples of where earlier attempts failed.",
+    "result": {
+      "url": "https://bones.suixu.ai/?lang=en&from=readme-en",
+      "label": "Play Hundred Bones",
+      "image": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/3cb9cd672c4b35dc4fa20a07774a9f82e4fe438a/src/film/idle.webp",
+      "alt": "A pixel-art heroine breathes with her feet planted as her coat and hair move",
+      "image_size": [
+        640,
+        360
+      ]
+    },
+    "followup": {
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.0",
+      "label": "Source, tests and prompt"
+    },
+    "source_date": "2026-12-30",
+    "added_on": "2026-12-30"
+  },
+  {
+    "id": "recover-crashed-video-edit",
+    "interests": [
+      "behind-scenes",
+      "real-world"
+    ],
+    "resources": [
+      "prompt"
+    ],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@simonw",
+    "source_language": "en",
+    "url": "https://x.com/simonw/status/2138008527033835598",
+    "title": "Salvage a crashed video edit",
+    "preview": "When Descript showed a black screen, a coding agent found the raw recordings in its cache and cut the final tutorial from those files.",
+    "significance": "After restarting Descript, Simon Willison could see his webcam inset but had lost the screen recording in the edit. He gave the coding agent a screenshot and asked it to search the app cache.",
+    "summary": "Willison says the agent recovered the source video files and built the final cut from those files alone. The published tutorial shows the recovered screen recording alongside his commentary.",
+    "excerpt": "I need you to dig around in the Descript cache and see if you can recover the lost data",
+    "result": {
+      "url": "https://datasette.io/videos/day-25-building-datasette-plugins",
+      "label": "Watch the recovered edit",
+      "image": "https://static.simonwillison.net/static/2026/descript-broke.webp",
+      "alt": "Descript shows a black screen recording with a visible webcam inset",
+      "image_size": [
+        2000,
+        1258
+      ]
+    },
+    "followup": {
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/#recovering-a-crashed-descript-session",
+      "label": "Recovery notes and original request"
+    },
+    "source_date": "2026-12-30",
+    "added_on": "2026-12-30"
+  },
+  {
+    "id": "give-coding-agents-a-robot-arm",
+    "interests": [
+      "experiments",
+      "mashups"
+    ],
+    "resources": [],
+    "group": "challenge",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@TencentHunyuan",
+    "source_language": "en",
+    "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+    "title": "Give coding agents a robot arm",
+    "preview": "Eight coding agents stacked blocks in a simulator. With only RGB images, six succeeded on the first try and total moves rose from 27 to 140.",
+    "significance": "Tencent's Hypa experiment gave coding agents five tools for robot control. JP Caparas independently built a tabletop simulation to test the interface with eight agents and scored the outcome with a separate evaluator.",
+    "summary": "In the independent test, all eight agents stacked blocks with RGB, depth and camera calibration. Removing depth and calibration made the agents probe the scene more often. These trials used a simulated arm.",
+    "result": {
+      "url": "https://hy.tencent.com/research/hypa",
+      "label": "Hypa research and demos"
+    },
+    "reuse": [
+      {
+        "url": "https://news.sulat.com/2026/12/29/tencent-hypa/",
+        "author": "JP Caparas",
+        "summary": "Independent block-stacking simulation with a separate evaluator and a camera-input comparison.",
+        "result_url": "https://news.sulat.com/wp-content/uploads/2026/12/robot-arm-agent-rig.zip",
+        "result_label": "Download test rig and logs"
+      }
+    ],
+    "source_date": "2026-12-28",
+    "added_on": "2026-12-30"
+  },
+  {
     "id": "light-at-four-metres-per-second",
     "interests": [
       "experiments",

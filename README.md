@@ -12,6 +12,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
+<li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
+<li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
+<li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
@@ -29,17 +32,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
-<li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
-<li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
-<li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (9)</summary>
+<details><summary>Mind-bending experiments (10)</summary>
 <ul>
+<li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
@@ -50,21 +51,24 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
 </ul></details>
-<details><summary>Creative transformations (5)</summary>
+<details><summary>Creative transformations (6)</summary>
 <ul>
+<li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (2)</summary>
+<details><summary>Unexpected mashups (3)</summary>
 <ul>
+<li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (4)</summary>
+<details><summary>AI in the real world (5)</summary>
 <ul>
+<li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
@@ -76,8 +80,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (6)</summary>
+<details><summary>Behind the scenes (8)</summary>
 <ul>
+<li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
+<li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -96,16 +102,19 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (5)</summary>
+<details><summary>Live demos (6)</summary>
 <ul>
+<li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Prompts &amp; excerpts (6)</summary>
+<details><summary>Prompts &amp; excerpts (8)</summary>
 <ul>
+<li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
+<li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -113,15 +122,17 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (4)</summary>
+<details><summary>Open source (5)</summary>
 <ul>
+<li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Remixed by others (6)</summary>
+<details><summary>Remixed by others (7)</summary>
 <ul>
+<li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a></li>
@@ -150,6 +161,65 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
+
+- <a id="case-animate-one-pixel-sprite"></a><strong>Make a pixel sprite breathe</strong> ·&nbsp;<a href="https://x.com/0x0funky/status/2138004500191559997">@0x0funky</a><br>Give a coding agent one finished sprite and a motion brief. It makes a breathing loop with planted feet and a scarf that moves on its own.
+
+  <img src="https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/3cb9cd672c4b35dc4fa20a07774a9f82e4fe438a/src/film/idle.webp" alt="A pixel-art heroine breathes with her feet planted as her coat and hair move" width="608" height="342">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://bones.suixu.ai/?lang=en&amp;from=readme-en">Play Hundred Bones</a></p>
+
+  <p>In Agent Sprite Forge 1.2, the agent defines what can move and which points stay anchored. The tool renders the frames and checks for drift. Hair, scarf and blinks can run on separate timing.</p>
+
+  <p>The author reports 46 idle-animation trials for Hundred Bones. Press Enter to start the Lantern Colossus fight. The release notes include the test prompt and examples of where earlier attempts failed.</p>
+
+  <p><a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.0">Source, tests and prompt</a></p>
+
+  <p>2026-12-30</p>
+
+  </details>
+
+- <a id="case-recover-crashed-video-edit"></a><strong>Salvage a crashed video edit</strong> ·&nbsp;<a href="https://x.com/simonw/status/2138008527033835598">@simonw</a><br>When Descript showed a black screen, a coding agent found the raw recordings in its cache and cut the final tutorial from those files.
+
+  <img src="https://static.simonwillison.net/static/2026/descript-broke.webp" alt="Descript shows a black screen recording with a visible webcam inset" width="572" height="360">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://datasette.io/videos/day-25-building-datasette-plugins">Watch the recovered edit</a></p>
+
+  <p><strong>Prompt excerpt</strong></p>
+
+  <blockquote>I need you to dig around in the Descript cache and see if you can recover the lost data</blockquote>
+
+  <p>After restarting Descript, Simon Willison could see his webcam inset but had lost the screen recording in the edit. He gave the coding agent a screenshot and asked it to search the app cache.</p>
+
+  <p>Willison says the agent recovered the source video files and built the final cut from those files alone. The published tutorial shows the recovered screen recording alongside his commentary.</p>
+
+  <p><a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/#recovering-a-crashed-descript-session">Recovery notes and original request</a></p>
+
+  <p>2026-12-30</p>
+
+  </details>
+
+- <a id="case-give-coding-agents-a-robot-arm"></a><strong>Give coding agents a robot arm</strong> ·&nbsp;<a href="https://x.com/TencentHunyuan/status/2137539261385826754">@TencentHunyuan</a><br>Eight coding agents stacked blocks in a simulator. With only RGB images, six succeeded on the first try and total moves rose from 27 to 140.
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://hy.tencent.com/research/hypa">Hypa research and demos</a></p>
+
+  <p>Tencent&#x27;s Hypa experiment gave coding agents five tools for robot control. JP Caparas independently built a tabletop simulation to test the interface with eight agents and scored the outcome with a separate evaluator.</p>
+
+  <p>In the independent test, all eight agents stacked blocks with RGB, depth and camera calibration. Removing depth and calibration made the agents probe the scene more often. These trials used a simulated arm.</p>
+
+  <p>Independent block-stacking simulation with a separate evaluator and a camera-input comparison. · <a href="https://news.sulat.com/2026/12/29/tencent-hypa/">JP Caparas</a> · <a href="https://news.sulat.com/wp-content/uploads/2026/12/robot-arm-agent-rig.zip">Download test rig and logs</a></p>
+
+  <p>2026-12-28</p>
+
+  </details>
 
 - <a id="case-light-at-four-metres-per-second"></a><strong>When light moves at 4 m/s</strong> ·&nbsp;<a href="https://x.com/ZryMiller/status/2137226541935587668">@ZryMiller</a><br>AI turned a 4 m/s light rule into a Blender film. A hand moves before its shadow, and a face arrives late in its own reflection.
 
