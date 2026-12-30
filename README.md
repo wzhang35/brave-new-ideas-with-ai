@@ -12,6 +12,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
+<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
@@ -31,15 +32,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 <li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 <li><a href="#case-three-cities">Three AIs build in Cities: Skylines</a></li>
-<li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (9)</summary>
+<details><summary>Mind-bending experiments (10)</summary>
 <ul>
+<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
@@ -76,8 +77,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (6)</summary>
+<details><summary>Behind the scenes (7)</summary>
 <ul>
+<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -113,8 +115,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (4)</summary>
+<details><summary>Open source (5)</summary>
 <ul>
+<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
@@ -150,6 +153,25 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
+
+- <a id="case-clean-ai-generated-game-meshes"></a><strong>Clean up AI-made 3D meshes</strong> ·&nbsp;<a href="https://x.com/mapte_fireball/status/2138159065562042388">@mapte_fireball</a><br>Start with a reference image, then generate, remesh and check a textured prop. One test cut a bunny from 10 million to 28,000 triangles.
+
+  <img src="https://raw.githubusercontent.com/khalil1250/VoxRivet/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/media/bunny.png" alt="Reference image and three mesh renders, from raw output to the 28,000-triangle bunny" width="608" height="207">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://github.com/khalil1250/VoxRivet">VoxRivet source and samples</a></p>
+
+  <p>@mapte_fireball shared VoxRivet, an open-source pipeline by the maintainer of khalil1250/VoxRivet. It turns reference images into textured GLBs, then checks for open edges and intersections before import.</p>
+
+  <p>The author compared four remeshing settings on the same 20 generated assets. At a 28,000-triangle target, 17 of 20 meshes were watertight with Solid 512, compared with 2 of 20 using UDF 512. Some intersections remained.</p>
+
+  <p><a href="https://github.com/khalil1250/VoxRivet/blob/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/benchmark.md">Test settings and results</a></p>
+
+  <p>2026-12-30</p>
+
+  </details>
 
 - <a id="case-light-at-four-metres-per-second"></a><strong>When light moves at 4 m/s</strong> ·&nbsp;<a href="https://x.com/ZryMiller/status/2137226541935587668">@ZryMiller</a><br>AI turned a 4 m/s light rule into a Blender film. A hand moves before its shadow, and a face arrives late in its own reflection.
 
