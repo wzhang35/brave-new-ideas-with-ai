@@ -1,5 +1,41 @@
 [
   {
+    "id": "clean-ai-generated-game-meshes",
+    "interests": [
+      "behind-scenes",
+      "experiments"
+    ],
+    "resources": [
+      "source"
+    ],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@mapte_fireball",
+    "source_language": "ja",
+    "url": "https://x.com/mapte_fireball/status/2138159065562042388",
+    "title": "Clean up AI-made 3D meshes",
+    "preview": "Start with a reference image, then generate, remesh and check a textured prop. One test cut a bunny from 10 million to 28,000 triangles.",
+    "significance": "@mapte_fireball shared VoxRivet, an open-source pipeline by the maintainer of khalil1250/VoxRivet. It turns reference images into textured GLBs, then checks for open edges and intersections before import.",
+    "summary": "The author compared four remeshing settings on the same 20 generated assets. At a 28,000-triangle target, 17 of 20 meshes were watertight with Solid 512, compared with 2 of 20 using UDF 512. Some intersections remained.",
+    "result": {
+      "url": "https://github.com/khalil1250/VoxRivet",
+      "label": "VoxRivet source and samples",
+      "image": "https://raw.githubusercontent.com/khalil1250/VoxRivet/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/media/bunny.png",
+      "alt": "Reference image and three mesh renders, from raw output to the 28,000-triangle bunny",
+      "image_size": [
+        1801,
+        612
+      ]
+    },
+    "followup": {
+      "url": "https://github.com/khalil1250/VoxRivet/blob/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/benchmark.md",
+      "label": "Test settings and results"
+    },
+    "source_date": "2026-12-30",
+    "added_on": "2026-12-31"
+  },
+  {
     "id": "animate-one-pixel-sprite",
     "interests": [
       "transformations",
@@ -19,7 +55,7 @@
     "title": "Make a pixel sprite breathe",
     "preview": "Give a coding agent one finished sprite and a motion brief. It makes a breathing loop with planted feet and a scarf that moves on its own.",
     "significance": "In Agent Sprite Forge 1.2, the agent defines what can move and which points stay anchored. The tool renders the frames and checks for drift. Hair, scarf and blinks can run on separate timing.",
-    "summary": "The author reports 46 idle-animation trials for Hundred Bones. Press Enter to start the Lantern Colossus fight. The release notes include the test prompt and examples of where earlier attempts failed.",
+    "summary": "The release video shows 46 idle animations from Hundred Bones. Press Enter to start the Lantern Colossus fight. The release notes include the test prompt and examples of where earlier attempts failed.",
     "result": {
       "url": "https://bones.suixu.ai/?lang=en&from=readme-en",
       "label": "Play Hundred Bones",

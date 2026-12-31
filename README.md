@@ -12,6 +12,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
+<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
@@ -31,15 +32,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
-<li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (10)</summary>
+<details><summary>Mind-bending experiments (11)</summary>
 <ul>
+<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -80,8 +81,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (8)</summary>
+<details><summary>Behind the scenes (9)</summary>
 <ul>
+<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
@@ -122,8 +124,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (5)</summary>
+<details><summary>Open source (6)</summary>
 <ul>
+<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -162,6 +165,25 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 ## All cases
 
+- <a id="case-clean-ai-generated-game-meshes"></a><strong>Clean up AI-made 3D meshes</strong> ·&nbsp;<a href="https://x.com/mapte_fireball/status/2138159065562042388">@mapte_fireball</a><br>Start with a reference image, then generate, remesh and check a textured prop. One test cut a bunny from 10 million to 28,000 triangles.
+
+  <img src="https://raw.githubusercontent.com/khalil1250/VoxRivet/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/media/bunny.png" alt="Reference image and three mesh renders, from raw output to the 28,000-triangle bunny" width="608" height="207">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://github.com/khalil1250/VoxRivet">VoxRivet source and samples</a></p>
+
+  <p>@mapte_fireball shared VoxRivet, an open-source pipeline by the maintainer of khalil1250/VoxRivet. It turns reference images into textured GLBs, then checks for open edges and intersections before import.</p>
+
+  <p>The author compared four remeshing settings on the same 20 generated assets. At a 28,000-triangle target, 17 of 20 meshes were watertight with Solid 512, compared with 2 of 20 using UDF 512. Some intersections remained.</p>
+
+  <p><a href="https://github.com/khalil1250/VoxRivet/blob/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/benchmark.md">Test settings and results</a></p>
+
+  <p>2026-12-30</p>
+
+  </details>
+
 - <a id="case-animate-one-pixel-sprite"></a><strong>Make a pixel sprite breathe</strong> ·&nbsp;<a href="https://x.com/0x0funky/status/2138004500191559997">@0x0funky</a><br>Give a coding agent one finished sprite and a motion brief. It makes a breathing loop with planted feet and a scarf that moves on its own.
 
   <img src="https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/3cb9cd672c4b35dc4fa20a07774a9f82e4fe438a/src/film/idle.webp" alt="A pixel-art heroine breathes with her feet planted as her coat and hair move" width="608" height="342">
@@ -173,7 +195,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   <p>In Agent Sprite Forge 1.2, the agent defines what can move and which points stay anchored. The tool renders the frames and checks for drift. Hair, scarf and blinks can run on separate timing.</p>
 
-  <p>The author reports 46 idle-animation trials for Hundred Bones. Press Enter to start the Lantern Colossus fight. The release notes include the test prompt and examples of where earlier attempts failed.</p>
+  <p>The release video shows 46 idle animations from Hundred Bones. Press Enter to start the Lantern Colossus fight. The release notes include the test prompt and examples of where earlier attempts failed.</p>
 
   <p><a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.0">Source, tests and prompt</a></p>
 
