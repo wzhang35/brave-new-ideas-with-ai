@@ -153,7 +153,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 ## All cases
 
-- <a id="case-render-a-lighthouse-storm"></a><strong>Render a lighthouse storm</strong> ·&nbsp;<a href="https://x.com/poteto/status/2138743424945881331">@poteto</a><br>AI wrote a 3D engine for a storm at sea. Pause the waves and take over the camera to inspect the lighthouse from another angle.
+- <a id="case-render-a-lighthouse-storm"></a><strong>Render a lighthouse storm</strong> ·&nbsp;<a href="https://x.com/poteto/status/2138743424945881331">@poteto</a><br>A coding agent wrote the renderer for this storm from scratch. Freeze a wave mid-break in your browser and move the camera around the lighthouse.
 
   <img src="https://maple-pebble-kite.potetos.workers.dev/media/storm-lighthouse/thumb-6ee04e57a8d55cd5.jpg" alt="Waves break against a stone lighthouse on a rocky island" width="608" height="342">
 

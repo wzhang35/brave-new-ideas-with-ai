@@ -15,7 +15,7 @@
     "source_language": "en",
     "url": "https://x.com/poteto/status/2138743424945881331",
     "title": "Render a lighthouse storm",
-    "preview": "AI wrote a 3D engine for a storm at sea. Pause the waves and take over the camera to inspect the lighthouse from another angle.",
+    "preview": "A coding agent wrote the renderer for this storm from scratch. Freeze a wave mid-break in your browser and move the camera around the lighthouse.",
     "significance": "Lauren used Grok 5 to write a renderer tailored to each of ten browser scenes. In Storm Lighthouse, the scene stays interactive when playback pauses, so you can switch from the camera path and inspect the same moment from another angle.",
     "summary": "Open Storm Lighthouse, wait for the live scene to start, then pause and select Free camera. Drag to orbit or use WASD to move. The author recommends a capable GPU, and the page offers a recording if real-time rendering is slow.",
     "result": {
