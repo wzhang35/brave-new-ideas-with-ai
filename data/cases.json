@@ -1,41 +1,5 @@
 [
   {
-    "id": "clean-ai-generated-game-meshes",
-    "interests": [
-      "behind-scenes",
-      "experiments"
-    ],
-    "resources": [
-      "source"
-    ],
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@mapte_fireball",
-    "source_language": "ja",
-    "url": "https://x.com/mapte_fireball/status/2138159065562042388",
-    "title": "Clean up AI-made 3D meshes",
-    "preview": "Start with a reference image, then generate, remesh and check a textured prop. One test cut a bunny from 10 million to 28,000 triangles.",
-    "significance": "@mapte_fireball shared VoxRivet, an open-source pipeline by the maintainer of khalil1250/VoxRivet. It turns reference images into textured GLBs, then checks for open edges and intersections before import.",
-    "summary": "The author compared four remeshing settings on the same 20 generated assets. At a 28,000-triangle target, 17 of 20 meshes were watertight with Solid 512, compared with 2 of 20 using UDF 512. Some intersections remained.",
-    "result": {
-      "url": "https://github.com/khalil1250/VoxRivet",
-      "label": "VoxRivet source and samples",
-      "image": "https://raw.githubusercontent.com/khalil1250/VoxRivet/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/media/bunny.png",
-      "alt": "Reference image and three mesh renders, from raw output to the 28,000-triangle bunny",
-      "image_size": [
-        1801,
-        612
-      ]
-    },
-    "followup": {
-      "url": "https://github.com/khalil1250/VoxRivet/blob/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/benchmark.md",
-      "label": "Test settings and results"
-    },
-    "source_date": "2026-12-30",
-    "added_on": "2026-12-31"
-  },
-  {
     "id": "animate-one-pixel-sprite",
     "interests": [
       "transformations",
@@ -53,7 +17,7 @@
     "source_language": "en",
     "url": "https://x.com/0x0funky/status/2138004500191559997",
     "title": "Make a pixel sprite breathe",
-    "preview": "Give a coding agent one finished sprite and a motion brief. It makes a breathing loop with planted feet and a scarf that moves on its own.",
+    "preview": "A coding agent gives your finished pixel sprite a breathing loop. Its scarf sways while its face stays the same and its feet stay planted.",
     "significance": "In Agent Sprite Forge 1.2, the agent defines what can move and which points stay anchored. The tool renders the frames and checks for drift. Hair, scarf and blinks can run on separate timing.",
     "summary": "The release video shows 46 idle animations from Hundred Bones. Press Enter to start the Lantern Colossus fight. The release notes include the test prompt and examples of where earlier attempts failed.",
     "result": {
@@ -74,43 +38,6 @@
     "added_on": "2026-12-30"
   },
   {
-    "id": "recover-crashed-video-edit",
-    "interests": [
-      "behind-scenes",
-      "real-world"
-    ],
-    "resources": [
-      "prompt"
-    ],
-    "group": "make",
-    "task": "create",
-    "evidence": "artifact",
-    "author": "@simonw",
-    "source_language": "en",
-    "url": "https://x.com/simonw/status/2138008527033835598",
-    "title": "Salvage a crashed video edit",
-    "preview": "When Descript showed a black screen, a coding agent found the raw recordings in its cache and cut the final tutorial from those files.",
-    "significance": "After restarting Descript, Simon Willison could see his webcam inset but had lost the screen recording in the edit. He gave the coding agent a screenshot and asked it to search the app cache.",
-    "summary": "Willison says the agent recovered the source video files and built the final cut from those files alone. The published tutorial shows the recovered screen recording alongside his commentary.",
-    "excerpt": "I need you to dig around in the Descript cache and see if you can recover the lost data",
-    "result": {
-      "url": "https://datasette.io/videos/day-25-building-datasette-plugins",
-      "label": "Watch the recovered edit",
-      "image": "https://static.simonwillison.net/static/2026/descript-broke.webp",
-      "alt": "Descript shows a black screen recording with a visible webcam inset",
-      "image_size": [
-        2000,
-        1258
-      ]
-    },
-    "followup": {
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/#recovering-a-crashed-descript-session",
-      "label": "Recovery notes and original request"
-    },
-    "source_date": "2026-12-30",
-    "added_on": "2026-12-30"
-  },
-  {
     "id": "give-coding-agents-a-robot-arm",
     "interests": [
       "experiments",
@@ -124,9 +51,9 @@
     "source_language": "en",
     "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
     "title": "Give coding agents a robot arm",
-    "preview": "Eight coding agents stacked blocks in a simulator. With only RGB images, six succeeded on the first try and total moves rose from 27 to 140.",
-    "significance": "Tencent's Hypa experiment gave coding agents five tools for robot control. JP Caparas independently built a tabletop simulation to test the interface with eight agents and scored the outcome with a separate evaluator.",
-    "summary": "In the independent test, all eight agents stacked blocks with RGB, depth and camera calibration. Removing depth and calibration made the agents probe the scene more often. These trials used a simulated arm.",
+    "preview": "Some coding agents nudged a simulated arm and compared photos to judge depth. With color photos alone, six of eight stacked blocks on the first try.",
+    "significance": "Tencent's Hypa wraps robot observations and actions in five tools that existing coding agents such as Codex and Claude Code can call. Inspired by Hypa, JP Caparas wrote his own simplified simulator with the same five calls.",
+    "summary": "For the tray task, Codex wrote Python to locate the blocks by color and depth. In the stacking task, all eight models succeeded with depth maps and camera calibration. When Caparas removed both and supplied only color photos, six of eight succeeded on the first try.",
     "result": {
       "url": "https://hy.tencent.com/research/hypa",
       "label": "Hypa research and demos"
@@ -160,7 +87,7 @@
     "source_language": "en",
     "url": "https://x.com/ZryMiller/status/2137226541935587668",
     "title": "When light moves at 4 m/s",
-    "preview": "AI turned a 4 m/s light rule into a Blender film. A hand moves before its shadow, and a face arrives late in its own reflection.",
+    "preview": "In an AI-made Blender shot, light travels at jogging speed. A hand moves before its shadow, and a face appears late in its reflection.",
     "significance": "Zach used a coding agent to turn a fictional lighting rule into a 25-second first-person Blender shot. The scene shows the figure, its shadow and its reflection at different moments. The artist took creative liberties with relativity, including leaving out Doppler color shifts.",
     "summary": "The production notes explain how separate animation states drive delayed shadows and reflections. The prompt and Python scripts are public. Rerendering the full scene requires additional assets.",
     "result": {
@@ -194,7 +121,7 @@
     "source_language": "en",
     "url": "https://x.com/ediz_mercan/status/2137246287665782863",
     "title": "Age a face from 8 to 90",
-    "preview": "AI wrote a browser renderer for a face you can age from 8 to 90. Pull its cheek or shine a flashlight on it and watch it react.",
+    "preview": "He looks like a photo until you tug his cheek. One AI-written HTML file renders his face live in your browser, with no image files at runtime.",
     "significance": "Ediz Ege Mercan published a WebGPU portrait that responds to touch and lighting in real time. He credits a coding model with writing the renderer and says it uses no photographs or 3D scans as input.",
     "summary": "On desktop Chrome or Edge, let the first load finish. Try the flashlight, then move the age slider to see the same face change. The source includes the geometry, shading and interaction code.",
     "result": {
@@ -270,7 +197,7 @@
     "source_language": "en",
     "url": "https://x.com/OpenAI/status/2135793038618436025",
     "title": "Build an editable scarf shot",
-    "preview": "AI built a 7,488-point scarf that snags on a goat's horns. A Blender remake shows how to recolor the scarf without moving the scene.",
+    "preview": "AI simulated a scarf blowing from a stall onto a goat’s horns. A Blender remake lets you change its color while keeping the motion.",
     "significance": "GPT-Ada directed the forces that carry the scarf from a market stall to a goat's horns in one continuous simulation. The study exposes separate controls for the cloth, camera and fabric pattern.",
     "summary": "Ask for an editable scene, named objects, build scripts and a render. Then change one property by hand and render the same frame to check the handoff.",
     "excerpt": "Carry a red scarf from a market stall to a mountain goat’s horns.",
@@ -386,7 +313,7 @@
       "url": "https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6",
       "label": "Read the prompts and terrain assumptions"
     },
-    "preview": "A 3D test put part of a Welsh mountain range in the Grand Canyon. Flip it upside down and it fits with 58 m to spare."
+    "preview": "An AI-built terrain model puts part of a Welsh mountain range in the Grand Canyon. Turn it upside down and it clears the rim by 58 m."
   },
   {
     "id": "desk-typing-vietnamese",
@@ -416,7 +343,7 @@
       "url": "https://x.com/tdinh_me/status/2133394138439819530",
       "label": "Read the retest thread"
     },
-    "preview": "Skeptical, Tony Dinh filmed his fingers typing on an imaginary keyboard. From that video, Astra reconstructed two paragraphs of text.",
+    "preview": "Tony Dinh tapped out text on a bare desk. AI recognized Vietnamese from the video and returned two paragraphs, accents included.",
     "reuse": [
       {
         "author": "@andrepiske",
@@ -521,7 +448,7 @@
       "url": "https://x.com/toyxyz3/status/2131839433884438846",
       "label": "How the reference image was used"
     },
-    "preview": "From a finished illustration, AI invents the sketch, ink and shading as if you were watching the artist work. Even the layer panel is generated."
+    "preview": "From one finished illustration, AI faked a drawing timelapse. It invented the sketch, ink and shading, right down to the layer panel."
   },
   {
     "id": "qingming-shot-review",
@@ -641,7 +568,7 @@
       "url": "https://x.com/MinLiBuilds/status/2129966661851824261",
       "label": "Read the geometry and animation spec"
     },
-    "preview": "Claude turned a creature video into rules for shape and motion. Two models used those rules to build different 3D jellyfish."
+    "preview": "Two models used one design brief from a video. One built a dark jellyfish with thin strands. The other made a translucent one with broad ruffles."
   },
   {
     "id": "game-map-palette",
@@ -681,7 +608,7 @@
         "result_label": "See Vancouver"
       }
     ],
-    "preview": "Claude redrew Berlin in GTA VI’s colors using real map data, down to the city’s blue rooftops and turquoise waterways."
+    "preview": "Claude used colors from a GTA VI map to redraw Berlin’s real streets. A second mapmaker used the palette on Vancouver."
   },
   {
     "id": "census-game-map",
@@ -807,7 +734,7 @@
       "video_seconds": 24,
       "github_video": "https://github.com/user-attachments/assets/644b771e-aa99-4a90-b16d-c7995561b04d"
     },
-    "preview": "Around 4 a.m., Claude mixed six shades and checked them with a camera. By morning, the robot had finished an autumn watercolor.",
+    "preview": "A robot painted an autumn tree in 303 strokes, mixing six shades as it went. Claude measured their lightness from a photo.",
     "followup": {
       "url": "https://dhvanil.com/pb27/work/autumn-crown",
       "label": "See the brushstroke replay and palette record"
@@ -847,7 +774,7 @@
       "url": "https://x.com/fofrAI/status/2123097273618006072",
       "label": "How to read a word against the key"
     },
-    "preview": "Open a word to compare the original handwriting with a proposed reading. The viewer covers 18 lines of the letter."
+    "preview": "Gemini used a surviving key to propose a reading of a 1466 letter. Click a word to check it against the original symbols and the key."
   },
   {
     "id": "sheep-gate",

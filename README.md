@@ -4,17 +4,9 @@
 
 Explore real projects, interactive demos and ideas worth stealing.
 
-### Editor’s picks
-
-- <a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a>
-- <a href="#case-sheep-gate">Claude puts four sheep to bed</a>
-- <a href="#case-desk-typing-vietnamese">AI reads typing on a bare desk</a>
-
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
-<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
-<li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -32,15 +24,16 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
+<li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
+<li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (11)</summary>
+<details><summary>Mind-bending experiments (10)</summary>
 <ul>
-<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -67,9 +60,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (5)</summary>
+<details><summary>AI in the real world (4)</summary>
 <ul>
-<li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
@@ -81,21 +73,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Behind the scenes (9)</summary>
+<details><summary>How it was made (7)</summary>
 <ul>
-<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
-<li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
-</ul></details>
-<details><summary>Discovery &amp; exploration (1)</summary>
-<ul>
-<li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 </ul></details>
 <details><summary>AI vs. AI (2)</summary>
 <ul>
@@ -113,10 +99,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Prompts &amp; excerpts (8)</summary>
+<details><summary>Prompts &amp; excerpts (7)</summary>
 <ul>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
-<li><a href="#case-recover-crashed-video-edit">Salvage a crashed video edit</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -124,9 +109,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (6)</summary>
+<details><summary>Open source (5)</summary>
 <ul>
-<li><a href="#case-clean-ai-generated-game-meshes">Clean up AI-made 3D meshes</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -165,26 +149,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 ## All cases
 
-- <a id="case-clean-ai-generated-game-meshes"></a><strong>Clean up AI-made 3D meshes</strong> ·&nbsp;<a href="https://x.com/mapte_fireball/status/2138159065562042388">@mapte_fireball</a><br>Start with a reference image, then generate, remesh and check a textured prop. One test cut a bunny from 10 million to 28,000 triangles.
-
-  <img src="https://raw.githubusercontent.com/khalil1250/VoxRivet/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/media/bunny.png" alt="Reference image and three mesh renders, from raw output to the 28,000-triangle bunny" width="608" height="207">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://github.com/khalil1250/VoxRivet">VoxRivet source and samples</a></p>
-
-  <p>@mapte_fireball shared VoxRivet, an open-source pipeline by the maintainer of khalil1250/VoxRivet. It turns reference images into textured GLBs, then checks for open edges and intersections before import.</p>
-
-  <p>The author compared four remeshing settings on the same 20 generated assets. At a 28,000-triangle target, 17 of 20 meshes were watertight with Solid 512, compared with 2 of 20 using UDF 512. Some intersections remained.</p>
-
-  <p><a href="https://github.com/khalil1250/VoxRivet/blob/8710fc21ff14741dfe08e06b725914d3ffab14df/docs/benchmark.md">Test settings and results</a></p>
-
-  <p>2026-12-30</p>
-
-  </details>
-
-- <a id="case-animate-one-pixel-sprite"></a><strong>Make a pixel sprite breathe</strong> ·&nbsp;<a href="https://x.com/0x0funky/status/2138004500191559997">@0x0funky</a><br>Give a coding agent one finished sprite and a motion brief. It makes a breathing loop with planted feet and a scarf that moves on its own.
+- <a id="case-animate-one-pixel-sprite"></a><strong>Make a pixel sprite breathe</strong> ·&nbsp;<a href="https://x.com/0x0funky/status/2138004500191559997">@0x0funky</a><br>A coding agent gives your finished pixel sprite a breathing loop. Its scarf sways while its face stays the same and its feet stay planted.
 
   <img src="https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/3cb9cd672c4b35dc4fa20a07774a9f82e4fe438a/src/film/idle.webp" alt="A pixel-art heroine breathes with her feet planted as her coat and hair move" width="608" height="342">
 
@@ -203,39 +168,16 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-recover-crashed-video-edit"></a><strong>Salvage a crashed video edit</strong> ·&nbsp;<a href="https://x.com/simonw/status/2138008527033835598">@simonw</a><br>When Descript showed a black screen, a coding agent found the raw recordings in its cache and cut the final tutorial from those files.
-
-  <img src="https://static.simonwillison.net/static/2026/descript-broke.webp" alt="Descript shows a black screen recording with a visible webcam inset" width="572" height="360">
-
-  <details>
-  <summary>More details</summary>
-
-  <p><a href="https://datasette.io/videos/day-25-building-datasette-plugins">Watch the recovered edit</a></p>
-
-  <p><strong>Prompt excerpt</strong></p>
-
-  <blockquote>I need you to dig around in the Descript cache and see if you can recover the lost data</blockquote>
-
-  <p>After restarting Descript, Simon Willison could see his webcam inset but had lost the screen recording in the edit. He gave the coding agent a screenshot and asked it to search the app cache.</p>
-
-  <p>Willison says the agent recovered the source video files and built the final cut from those files alone. The published tutorial shows the recovered screen recording alongside his commentary.</p>
-
-  <p><a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/#recovering-a-crashed-descript-session">Recovery notes and original request</a></p>
-
-  <p>2026-12-30</p>
-
-  </details>
-
-- <a id="case-give-coding-agents-a-robot-arm"></a><strong>Give coding agents a robot arm</strong> ·&nbsp;<a href="https://x.com/TencentHunyuan/status/2137539261385826754">@TencentHunyuan</a><br>Eight coding agents stacked blocks in a simulator. With only RGB images, six succeeded on the first try and total moves rose from 27 to 140.
+- <a id="case-give-coding-agents-a-robot-arm"></a><strong>Give coding agents a robot arm</strong> ·&nbsp;<a href="https://x.com/TencentHunyuan/status/2137539261385826754">@TencentHunyuan</a><br>Some coding agents nudged a simulated arm and compared photos to judge depth. With color photos alone, six of eight stacked blocks on the first try.
 
   <details>
   <summary>More details</summary>
 
   <p><a href="https://hy.tencent.com/research/hypa">Hypa research and demos</a></p>
 
-  <p>Tencent&#x27;s Hypa experiment gave coding agents five tools for robot control. JP Caparas independently built a tabletop simulation to test the interface with eight agents and scored the outcome with a separate evaluator.</p>
+  <p>Tencent&#x27;s Hypa wraps robot observations and actions in five tools that existing coding agents such as Codex and Claude Code can call. Inspired by Hypa, JP Caparas wrote his own simplified simulator with the same five calls.</p>
 
-  <p>In the independent test, all eight agents stacked blocks with RGB, depth and camera calibration. Removing depth and calibration made the agents probe the scene more often. These trials used a simulated arm.</p>
+  <p>For the tray task, Codex wrote Python to locate the blocks by color and depth. In the stacking task, all eight models succeeded with depth maps and camera calibration. When Caparas removed both and supplied only color photos, six of eight succeeded on the first try.</p>
 
   <p>Independent block-stacking simulation with a separate evaluator and a camera-input comparison. · <a href="https://news.sulat.com/2026/12/29/tencent-hypa/">JP Caparas</a> · <a href="https://news.sulat.com/wp-content/uploads/2026/12/robot-arm-agent-rig.zip">Download test rig and logs</a></p>
 
@@ -243,7 +185,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-light-at-four-metres-per-second"></a><strong>When light moves at 4 m/s</strong> ·&nbsp;<a href="https://x.com/ZryMiller/status/2137226541935587668">@ZryMiller</a><br>AI turned a 4 m/s light rule into a Blender film. A hand moves before its shadow, and a face arrives late in its own reflection.
+- <a id="case-light-at-four-metres-per-second"></a><strong>When light moves at 4 m/s</strong> ·&nbsp;<a href="https://x.com/ZryMiller/status/2137226541935587668">@ZryMiller</a><br>In an AI-made Blender shot, light travels at jogging speed. A hand moves before its shadow, and a face appears late in its reflection.
 
   <div><a id="media-light-at-four-metres-per-second"><div><video src="https://github.com/user-attachments/assets/20e1e058-c07b-4188-a950-102632d1d62a" controls></video></div></a></div>
 
@@ -262,7 +204,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-age-a-face-in-the-browser"></a><strong>Age a face from 8 to 90</strong> ·&nbsp;<a href="https://x.com/ediz_mercan/status/2137246287665782863">@ediz_mercan</a><br>AI wrote a browser renderer for a face you can age from 8 to 90. Pull its cheek or shine a flashlight on it and watch it react.
+- <a id="case-age-a-face-in-the-browser"></a><strong>Age a face from 8 to 90</strong> ·&nbsp;<a href="https://x.com/ediz_mercan/status/2137246287665782863">@ediz_mercan</a><br>He looks like a photo until you tug his cheek. One AI-written HTML file renders his face live in your browser, with no image files at runtime.
 
   <img src="https://lab.edizegemercan.com/media/nobody/card.jpg" alt="Four renders of the same face at ages 8, 24, 58 and 90" width="608" height="319">
 
@@ -300,7 +242,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-editable-scarf-shot"></a><strong>Build an editable scarf shot</strong> ·&nbsp;<a href="https://x.com/OpenAI/status/2135793038618436025">@OpenAI</a><br>AI built a 7,488-point scarf that snags on a goat&#x27;s horns. A Blender remake shows how to recolor the scarf without moving the scene.
+- <a id="case-editable-scarf-shot"></a><strong>Build an editable scarf shot</strong> ·&nbsp;<a href="https://x.com/OpenAI/status/2135793038618436025">@OpenAI</a><br>AI simulated a scarf blowing from a stall onto a goat’s horns. A Blender remake lets you change its color while keeping the motion.
 
   <img src="https://pbs.twimg.com/amplify_video_thumb/2135793005504454656/img/pmLXL_SCFAob6YC-.jpg" alt="A red scarf folds and twists in the wind above a market stall" width="608" height="342">
 
@@ -359,7 +301,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-mountains-in-a-canyon"></a><strong>Can mountains fit in the Grand Canyon?</strong> ·&nbsp;<a href="https://x.com/simonw/status/2133702879563465154">@simonw</a><br>A 3D test put part of a Welsh mountain range in the Grand Canyon. Flip it upside down and it fits with 58 m to spare.
+- <a id="case-mountains-in-a-canyon"></a><strong>Can mountains fit in the Grand Canyon?</strong> ·&nbsp;<a href="https://x.com/simonw/status/2133702879563465154">@simonw</a><br>An AI-built terrain model puts part of a Welsh mountain range in the Grand Canyon. Turn it upside down and it clears the rim by 58 m.
 
   <div><a id="media-mountains-in-a-canyon"><div><video src="https://github.com/user-attachments/assets/4e4b6ea1-4d45-46be-8762-4f5062ee92a4" controls></video></div></a></div>
 
@@ -378,7 +320,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-desk-typing-vietnamese"></a><strong>AI reads typing on a bare desk</strong> ·&nbsp;<a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a><br>Skeptical, Tony Dinh filmed his fingers typing on an imaginary keyboard. From that video, Astra reconstructed two paragraphs of text.
+- <a id="case-desk-typing-vietnamese"></a><strong>AI reads typing on a bare desk</strong> ·&nbsp;<a href="https://x.com/tdinh_me/status/2133458888548925917">@tdinh_me</a><br>Tony Dinh tapped out text on a bare desk. AI recognized Vietnamese from the video and returned two paragraphs, accents included.
 
   <div><a id="media-desk-typing-vietnamese"><div><video src="https://github.com/user-attachments/assets/5421b719-133a-4128-99a2-f5fc7a7b3bd1" controls></video></div></a></div>
 
@@ -437,7 +379,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-drawing-timelapse-evidence"></a><strong>AI drawing timelapse</strong> ·&nbsp;<a href="https://x.com/toyxyz3/status/2131669576094249384">@toyxyz3</a><br>From a finished illustration, AI invents the sketch, ink and shading as if you were watching the artist work. Even the layer panel is generated.
+- <a id="case-drawing-timelapse-evidence"></a><strong>AI drawing timelapse</strong> ·&nbsp;<a href="https://x.com/toyxyz3/status/2131669576094249384">@toyxyz3</a><br>From one finished illustration, AI faked a drawing timelapse. It invented the sketch, ink and shading, right down to the layer panel.
 
   <div><a id="media-drawing-timelapse-evidence"><div><video src="https://github.com/user-attachments/assets/6b80f21f-7608-422d-84d0-7916c0b0315e" controls></video></div></a></div>
 
@@ -513,7 +455,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-creature-geometry-spec"></a><strong>One Clip, Two 3D Jellyfish</strong> ·&nbsp;<a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Claude turned a creature video into rules for shape and motion. Two models used those rules to build different 3D jellyfish.
+- <a id="case-creature-geometry-spec"></a><strong>One Clip, Two 3D Jellyfish</strong> ·&nbsp;<a href="https://x.com/MinLiBuilds/status/2129599511073116492">@MinLiBuilds</a><br>Two models used one design brief from a video. One built a dark jellyfish with thin strands. The other made a translucent one with broad ruffles.
 
   <div><a id="media-creature-geometry-spec"><div><video src="https://github.com/user-attachments/assets/225df7ce-f985-4207-9244-726ad3d68636" controls></video></div></a></div>
 
@@ -530,7 +472,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-game-map-palette"></a><strong>Redraw a city map in GTA VI colors</strong> ·&nbsp;<a href="https://x.com/juliusgehrig/status/2127043937592611280">@juliusgehrig</a><br>Claude redrew Berlin in GTA VI’s colors using real map data, down to the city’s blue rooftops and turquoise waterways.
+- <a id="case-game-map-palette"></a><strong>Redraw a city map in GTA VI colors</strong> ·&nbsp;<a href="https://x.com/juliusgehrig/status/2127043937592611280">@juliusgehrig</a><br>Claude used colors from a GTA VI map to redraw Berlin’s real streets. A second mapmaker used the palette on Vancouver.
 
   <img src="https://pbs.twimg.com/media/HYTHLqSW4AAFFEA?format=jpg&amp;name=900x900" alt="A map of central Berlin with turquoise water, green parks and blue rooftops" width="360" height="360">
 
@@ -568,7 +510,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-renaissance-letter"></a><strong>Read a coded letter from 1466</strong> ·&nbsp;<a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a><br>Open a word to compare the original handwriting with a proposed reading. The viewer covers 18 lines of the letter.
+- <a id="case-renaissance-letter"></a><strong>Read a coded letter from 1466</strong> ·&nbsp;<a href="https://x.com/fofrAI/status/2122745728359403942">@fofrAI</a><br>Gemini used a surviving key to propose a reading of a 1466 letter. Click a word to check it against the original symbols and the key.
 
   <img src="https://pbs.twimg.com/media/HXbAdqNX0AAy2sq.jpg?name=medium" alt="A word from the manuscript opened beside the historical key, with the matching symbols highlighted" width="560" height="360">
 
@@ -587,7 +529,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
   </details>
 
-- <a id="case-watercolor-tree"></a><strong>Robot paints, mixes its own colors</strong> ·&nbsp;<a href="https://x.com/dhvanil/status/2118756173721575767">@dhvanil</a><br>Around 4 a.m., Claude mixed six shades and checked them with a camera. By morning, the robot had finished an autumn watercolor.
+- <a id="case-watercolor-tree"></a><strong>Robot paints, mixes its own colors</strong> ·&nbsp;<a href="https://x.com/dhvanil/status/2118756173721575767">@dhvanil</a><br>A robot painted an autumn tree in 303 strokes, mixing six shades as it went. Claude measured their lightness from a photo.
 
   <div><a id="media-watercolor-tree"><div><video src="https://github.com/user-attachments/assets/644b771e-aa99-4a90-b16d-c7995561b04d" controls></video></div></a></div>
 

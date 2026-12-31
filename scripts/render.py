@@ -23,14 +23,13 @@ TASKS = {
     "build": "Software & evaluation",
     "life": "Everyday life",
 }
-FEATURED_CASES = ("mountains-in-a-canyon", "sheep-gate", "desk-typing-vietnamese")
 INTERESTS = {
     "experiments": "Mind-bending experiments",
     "transformations": "Creative transformations",
     "mashups": "Unexpected mashups",
     "real-world": "AI in the real world",
     "critic": "AI as a critic",
-    "behind-scenes": "Behind the scenes",
+    "behind-scenes": "How it was made",
     "discovery": "Discovery & exploration",
     "ai-vs-ai": "AI vs. AI",
 }
@@ -299,26 +298,6 @@ def case_item(case):
     return lines
 
 
-def featured_cases(cases):
-    by_id = {case["id"]: case for case in cases}
-    featured = [by_id[case_id] for case_id in FEATURED_CASES if case_id in by_id]
-    # Fill gaps when a featured case ages out of the catalogue.
-    if len(featured) < len(FEATURED_CASES):
-        recent = sorted(
-            (case for case in cases if case["id"] not in FEATURED_CASES and case["evidence"] == "artifact"),
-            key=lambda case: case["source_date"],
-            reverse=True,
-        )
-        featured.extend(recent[:len(FEATURED_CASES) - len(featured)])
-
-    lines = []
-    for case in featured:
-        lines.append("- " + html_link(case["title"], f'#case-{case["id"]}'))
-    if featured:
-        lines.append("")
-    return lines
-
-
 def case_index(label, cases):
     lines = [f"<details><summary>{escape(label)} ({len(cases)})</summary>", "<ul>"]
     for case in cases:
@@ -335,7 +314,8 @@ def navigation(cases):
         lines.append('<td valign="top">')
         for tag, label in FACETS[facet].items():
             matches = [c for c in cases if tag in tags_for(c, facet)]
-            if matches:
+            minimum = 2 if facet == "interest" and tag == "discovery" else 1
+            if len(matches) >= minimum:
                 lines += case_index(label, matches)
         lines.append("</td>")
     return lines + ["</tr></tbody></table>", ""]
@@ -348,8 +328,6 @@ def render(cases):
              "Explore real projects, interactive demos and ideas worth stealing.", ""]
     cases = sorted(cases, key=lambda c: (c["added_on"], c["source_date"]), reverse=True)
     if cases:
-        lines += ["### Editor’s picks", ""]
-        lines += featured_cases(cases)
         lines += navigation(cases)
     lines += ['<a id="cases"></a>', "", "## All cases", ""]
     if not cases:
