@@ -1,5 +1,41 @@
 [
   {
+    "id": "render-a-lighthouse-storm",
+    "interests": [
+      "behind-scenes",
+      "experiments"
+    ],
+    "resources": [
+      "live"
+    ],
+    "group": "make",
+    "task": "create",
+    "evidence": "artifact",
+    "author": "@poteto",
+    "source_language": "en",
+    "url": "https://x.com/poteto/status/2138743424945881331",
+    "title": "Render a lighthouse storm",
+    "preview": "AI wrote a 3D engine for a storm at sea. Pause the waves and take over the camera to inspect the lighthouse from another angle.",
+    "significance": "Lauren used Grok 5 to write a renderer tailored to each of ten browser scenes. In Storm Lighthouse, the scene stays interactive when playback pauses, so you can switch from the camera path and inspect the same moment from another angle.",
+    "summary": "Open Storm Lighthouse, wait for the live scene to start, then pause and select Free camera. Drag to orbit or use WASD to move. The author recommends a capable GPU, and the page offers a recording if real-time rendering is slow.",
+    "result": {
+      "url": "https://maple-pebble-kite.potetos.workers.dev/scene/storm-lighthouse",
+      "label": "Explore Storm Lighthouse",
+      "image": "https://maple-pebble-kite.potetos.workers.dev/media/storm-lighthouse/thumb-6ee04e57a8d55cd5.jpg",
+      "alt": "Waves break against a stone lighthouse on a rocky island",
+      "image_size": [
+        1920,
+        1080
+      ]
+    },
+    "followup": {
+      "url": "https://maple-pebble-kite.potetos.workers.dev/",
+      "label": "Explore all ten scenes"
+    },
+    "source_date": "2027-01-01",
+    "added_on": "2027-01-01"
+  },
+  {
     "id": "animate-one-pixel-sprite",
     "interests": [
       "transformations",
@@ -35,7 +71,14 @@
       "label": "Source, tests and prompt"
     },
     "source_date": "2026-12-30",
-    "added_on": "2026-12-30"
+    "added_on": "2026-12-30",
+    "reuse": [
+      {
+        "url": "https://ai-game.dev/blog/agent-sprite-forge-breathing-idle",
+        "author": "Ivan Murzak",
+        "summary": "Tested three ways to animate one fox knight, then played the 73-frame result in Godot. The boots stayed fixed and the face matched the original in every frame outside two blinks."
+      }
+    ]
   },
   {
     "id": "give-coding-agents-a-robot-arm",

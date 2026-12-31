@@ -6,6 +6,7 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
+<li><a href="#case-render-a-lighthouse-storm">Render a lighthouse storm</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
@@ -25,15 +26,15 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
 <li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
-<li><a href="#case-watercolor-tree">Robot paints, mixes its own colors</a></li>
 </ul></details>
 
 <table>
 <thead><tr><th>Explore by interest</th><th>Find something to try</th></tr></thead>
 <tbody><tr>
 <td valign="top">
-<details><summary>Mind-bending experiments (10)</summary>
+<details><summary>Mind-bending experiments (11)</summary>
 <ul>
+<li><a href="#case-render-a-lighthouse-storm">Render a lighthouse storm</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -73,8 +74,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>How it was made (7)</summary>
+<details><summary>How it was made (8)</summary>
 <ul>
+<li><a href="#case-render-a-lighthouse-storm">Render a lighthouse storm</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -90,8 +92,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (6)</summary>
+<details><summary>Live demos (7)</summary>
 <ul>
+<li><a href="#case-render-a-lighthouse-storm">Render a lighthouse storm</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
 <li><a href="#case-mountains-in-a-canyon">Can mountains fit in the Grand Canyon?</a></li>
@@ -117,8 +120,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-animation-layer-breakdown">AI animation, layer by layer</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>Remixed by others (7)</summary>
+<details><summary>Remixed by others (8)</summary>
 <ul>
+<li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -149,6 +153,25 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 ## All cases
 
+- <a id="case-render-a-lighthouse-storm"></a><strong>Render a lighthouse storm</strong> ·&nbsp;<a href="https://x.com/poteto/status/2138743424945881331">@poteto</a><br>AI wrote a 3D engine for a storm at sea. Pause the waves and take over the camera to inspect the lighthouse from another angle.
+
+  <img src="https://maple-pebble-kite.potetos.workers.dev/media/storm-lighthouse/thumb-6ee04e57a8d55cd5.jpg" alt="Waves break against a stone lighthouse on a rocky island" width="608" height="342">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://maple-pebble-kite.potetos.workers.dev/scene/storm-lighthouse">Explore Storm Lighthouse</a></p>
+
+  <p>Lauren used Grok 5 to write a renderer tailored to each of ten browser scenes. In Storm Lighthouse, the scene stays interactive when playback pauses, so you can switch from the camera path and inspect the same moment from another angle.</p>
+
+  <p>Open Storm Lighthouse, wait for the live scene to start, then pause and select Free camera. Drag to orbit or use WASD to move. The author recommends a capable GPU, and the page offers a recording if real-time rendering is slow.</p>
+
+  <p><a href="https://maple-pebble-kite.potetos.workers.dev/">Explore all ten scenes</a></p>
+
+  <p>2027-01-01</p>
+
+  </details>
+
 - <a id="case-animate-one-pixel-sprite"></a><strong>Make a pixel sprite breathe</strong> ·&nbsp;<a href="https://x.com/0x0funky/status/2138004500191559997">@0x0funky</a><br>A coding agent gives your finished pixel sprite a breathing loop. Its scarf sways while its face stays the same and its feet stay planted.
 
   <img src="https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/3cb9cd672c4b35dc4fa20a07774a9f82e4fe438a/src/film/idle.webp" alt="A pixel-art heroine breathes with her feet planted as her coat and hair move" width="608" height="342">
@@ -163,6 +186,8 @@ Explore real projects, interactive demos and ideas worth stealing.
   <p>The release video shows 46 idle animations from Hundred Bones. Press Enter to start the Lantern Colossus fight. The release notes include the test prompt and examples of where earlier attempts failed.</p>
 
   <p><a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.0">Source, tests and prompt</a></p>
+
+  <p>Tested three ways to animate one fox knight, then played the 73-frame result in Godot. The boots stayed fixed and the face matched the original in every frame outside two blinks. · <a href="https://ai-game.dev/blog/agent-sprite-forge-breathing-idle">Ivan Murzak</a></p>
 
   <p>2026-12-30</p>
 
