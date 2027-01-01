@@ -1,5 +1,79 @@
 [
   {
+    "id": "chip-design-to-silicon",
+    "interests": [
+      "real-world",
+      "behind-scenes"
+    ],
+    "resources": [
+      "source"
+    ],
+    "group": "challenge",
+    "task": "build",
+    "evidence": "artifact",
+    "author": "@rohanpaul_ai",
+    "source_language": "en",
+    "url": "https://x.com/rohanpaul_ai/status/2138524953461010918",
+    "title": "Design a chip in three days",
+    "preview": "With two engineers supervising, AI agents readied a chip for the factory in three days. On the bench, it matched over 2 million reference values.",
+    "significance": "Zhishuai Zhang and Zengchun Chen set the requirements, chose the architecture and reviewed each stage. The agents wrote the reference model and hardware logic, built tests and ran the tools that produced the final chip layout. The 28 nm chip implements one attention head, a building block used in language models.",
+    "summary": "Three days covers design through submission to the fab. After it came back, the authors measured 2,097,152 values across synthetic and handwriting inputs, all matching the reference bit for bit. The paper includes the die photo and the test setup. Rohan Paul shared the study on X.",
+    "result": {
+      "url": "https://arxiv.org/html/2612.43926v1",
+      "label": "Read the chip study",
+      "image": "https://arxiv.org/html/2612.43926v1/fig1_die_layout.png",
+      "alt": "The fabricated Vibe-Attention chip under a microscope alongside its design layout",
+      "image_size": [
+        672,
+        329
+      ]
+    },
+    "followup": {
+      "url": "https://github.com/cascode-ai/vibe-attention-rtl",
+      "label": "Hardware code and measured outputs"
+    },
+    "source_date": "2026-12-31",
+    "added_on": "2027-01-02"
+  },
+  {
+    "id": "hand-a-design-canvas-to-ai",
+    "interests": [
+      "mashups",
+      "behind-scenes"
+    ],
+    "resources": [
+      "live",
+      "prompt",
+      "source"
+    ],
+    "group": "make",
+    "task": "work",
+    "evidence": "artifact",
+    "author": "@ryanvogel",
+    "source_language": "en",
+    "url": "https://x.com/ryanvogel/status/2137905928234029294",
+    "title": "Hand a design canvas to AI",
+    "preview": "A designer turned a poster’s bowl pink by hand. Codex read the same canvas and used that pink for the button on a new matching phone page.",
+    "significance": "JP Caparas tested Ryan Vogel’s Bleed by asking Codex to draw a poster on an open canvas. After Caparas changed the bowl from red to pink, he asked for a matching mobile page. Codex picked up the new color from the file, and the text it added was editable.",
+    "summary": "The test includes both original prompts and the finished designs. Its Photoshop export also exposed a limit: 151 of 212 layers in the poster came out empty. The public sample lets you select a layer and switch from Design to Code to inspect it.",
+    "result": {
+      "url": "https://bleed.build/app?sample=showcase",
+      "label": "Try the design canvas",
+      "image": "https://news.sulat.com/wp-content/uploads/2027/01/bleed-editor-codex-poster-phone-page.png",
+      "alt": "JP Caparas’s Bleed canvas showing the pink noodle bowl poster and the matching phone page",
+      "image_size": [
+        1599,
+        999
+      ]
+    },
+    "followup": {
+      "url": "https://news.sulat.com/2027/01/01/bleed-design-tool/",
+      "label": "Independent test, prompts and source"
+    },
+    "source_date": "2026-12-29",
+    "added_on": "2027-01-02"
+  },
+  {
     "id": "render-a-lighthouse-storm",
     "interests": [
       "behind-scenes",

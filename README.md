@@ -6,6 +6,8 @@ Explore real projects, interactive demos and ideas worth stealing.
 
 <details><summary>Quick scan · Latest cases (20)</summary>
 <ul>
+<li><a href="#case-chip-design-to-silicon">Design a chip in three days</a></li>
+<li><a href="#case-hand-a-design-canvas-to-ai">Hand a design canvas to AI</a></li>
 <li><a href="#case-render-a-lighthouse-storm">Render a lighthouse storm</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
@@ -24,8 +26,6 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 <li><a href="#case-creature-geometry-spec">One Clip, Two 3D Jellyfish</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
-<li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
-<li><a href="#case-renaissance-letter">Read a coded letter from 1466</a></li>
 </ul></details>
 
 <table>
@@ -55,14 +55,16 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Unexpected mashups (3)</summary>
+<details><summary>Unexpected mashups (4)</summary>
 <ul>
+<li><a href="#case-hand-a-design-canvas-to-ai">Hand a design canvas to AI</a></li>
 <li><a href="#case-give-coding-agents-a-robot-arm">Give coding agents a robot arm</a></li>
 <li><a href="#case-game-map-palette">Redraw a city map in GTA VI colors</a></li>
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 </ul></details>
-<details><summary>AI in the real world (4)</summary>
+<details><summary>AI in the real world (5)</summary>
 <ul>
+<li><a href="#case-chip-design-to-silicon">Design a chip in three days</a></li>
 <li><a href="#case-rebuild-shredded-photo">Rebuild a shredded dog photo</a></li>
 <li><a href="#case-robot-wrist-camera-vase">A robot rights a tilting vase</a></li>
 <li><a href="#case-sheep-gate">Claude puts four sheep to bed</a></li>
@@ -74,8 +76,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 <li><a href="#case-paper-claim-verification">Check paper claims against code</a></li>
 </ul></details>
-<details><summary>How it was made (8)</summary>
+<details><summary>How it was made (10)</summary>
 <ul>
+<li><a href="#case-chip-design-to-silicon">Design a chip in three days</a></li>
+<li><a href="#case-hand-a-design-canvas-to-ai">Hand a design canvas to AI</a></li>
 <li><a href="#case-render-a-lighthouse-storm">Render a lighthouse storm</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
@@ -92,8 +96,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 </ul></details>
 </td>
 <td valign="top">
-<details><summary>Live demos (7)</summary>
+<details><summary>Live demos (8)</summary>
 <ul>
+<li><a href="#case-hand-a-design-canvas-to-ai">Hand a design canvas to AI</a></li>
 <li><a href="#case-render-a-lighthouse-storm">Render a lighthouse storm</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -102,8 +107,9 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-census-game-map">The US economy in Civilization VI style</a></li>
 <li><a href="#case-rainy-ramen">One JPEG to an interactive scene</a></li>
 </ul></details>
-<details><summary>Prompts &amp; excerpts (7)</summary>
+<details><summary>Prompts &amp; excerpts (8)</summary>
 <ul>
+<li><a href="#case-hand-a-design-canvas-to-ai">Hand a design canvas to AI</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-editable-scarf-shot">Build an editable scarf shot</a></li>
@@ -112,8 +118,10 @@ Explore real projects, interactive demos and ideas worth stealing.
 <li><a href="#case-drawing-timelapse-evidence">AI drawing timelapse</a></li>
 <li><a href="#case-qingming-shot-review">Review a 3D scene shot by shot</a></li>
 </ul></details>
-<details><summary>Open source (5)</summary>
+<details><summary>Open source (7)</summary>
 <ul>
+<li><a href="#case-chip-design-to-silicon">Design a chip in three days</a></li>
+<li><a href="#case-hand-a-design-canvas-to-ai">Hand a design canvas to AI</a></li>
 <li><a href="#case-animate-one-pixel-sprite">Make a pixel sprite breathe</a></li>
 <li><a href="#case-light-at-four-metres-per-second">When light moves at 4 m/s</a></li>
 <li><a href="#case-age-a-face-in-the-browser">Age a face from 8 to 90</a></li>
@@ -152,6 +160,44 @@ Explore real projects, interactive demos and ideas worth stealing.
 <a id="cases"></a>
 
 ## All cases
+
+- <a id="case-chip-design-to-silicon"></a><strong>Design a chip in three days</strong> ·&nbsp;<a href="https://x.com/rohanpaul_ai/status/2138524953461010918">@rohanpaul_ai</a><br>With two engineers supervising, AI agents readied a chip for the factory in three days. On the bench, it matched over 2 million reference values.
+
+  <img src="https://arxiv.org/html/2612.43926v1/fig1_die_layout.png" alt="The fabricated Vibe-Attention chip under a microscope alongside its design layout" width="608" height="298">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://arxiv.org/html/2612.43926v1">Read the chip study</a></p>
+
+  <p>Zhishuai Zhang and Zengchun Chen set the requirements, chose the architecture and reviewed each stage. The agents wrote the reference model and hardware logic, built tests and ran the tools that produced the final chip layout. The 28 nm chip implements one attention head, a building block used in language models.</p>
+
+  <p>Three days covers design through submission to the fab. After it came back, the authors measured 2,097,152 values across synthetic and handwriting inputs, all matching the reference bit for bit. The paper includes the die photo and the test setup. Rohan Paul shared the study on X.</p>
+
+  <p><a href="https://github.com/cascode-ai/vibe-attention-rtl">Hardware code and measured outputs</a></p>
+
+  <p>2026-12-31</p>
+
+  </details>
+
+- <a id="case-hand-a-design-canvas-to-ai"></a><strong>Hand a design canvas to AI</strong> ·&nbsp;<a href="https://x.com/ryanvogel/status/2137905928234029294">@ryanvogel</a><br>A designer turned a poster’s bowl pink by hand. Codex read the same canvas and used that pink for the button on a new matching phone page.
+
+  <img src="https://news.sulat.com/wp-content/uploads/2027/01/bleed-editor-codex-poster-phone-page.png" alt="JP Caparas’s Bleed canvas showing the pink noodle bowl poster and the matching phone page" width="576" height="360">
+
+  <details>
+  <summary>More details</summary>
+
+  <p><a href="https://bleed.build/app?sample=showcase">Try the design canvas</a></p>
+
+  <p>JP Caparas tested Ryan Vogel’s Bleed by asking Codex to draw a poster on an open canvas. After Caparas changed the bowl from red to pink, he asked for a matching mobile page. Codex picked up the new color from the file, and the text it added was editable.</p>
+
+  <p>The test includes both original prompts and the finished designs. Its Photoshop export also exposed a limit: 151 of 212 layers in the poster came out empty. The public sample lets you select a layer and switch from Design to Code to inspect it.</p>
+
+  <p><a href="https://news.sulat.com/2027/01/01/bleed-design-tool/">Independent test, prompts and source</a></p>
+
+  <p>2026-12-29</p>
+
+  </details>
 
 - <a id="case-render-a-lighthouse-storm"></a><strong>Render a lighthouse storm</strong> ·&nbsp;<a href="https://x.com/poteto/status/2138743424945881331">@poteto</a><br>A coding agent wrote the renderer for this storm from scratch. Freeze a wave mid-break in your browser and move the camera around the lighthouse.
 
